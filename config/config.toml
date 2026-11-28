@@ -9,7 +9,7 @@ recipients = ["age19udr0n8rg5uy54lxfx4twlhvcpq9aj8nn2qmrmv6j6z8lpcxgveq80unsc"]
 builtin = "history-watch"
 
 [bootstrap.hooks.post-dotfiles]
-run = "mise run decrypt-age"
+run = "mise decrypt-age"
 
 [dotfiles]
 "~/.config/atuin" = { mode = "track" }
