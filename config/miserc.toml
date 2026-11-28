@@ -3,8 +3,8 @@ env_conf_d = true
 
 [env_sets]
 # Base profiles
-linux-server = ["base", "linux-server"]
-macos-server = ["base", "macos-server"]
+linux-base = ["base", "linux-server"]
+macos-base = ["base", "macos-server"]
 
 # Desktop profiles
 linux-desktop = ["base", "desktop", "linux-desktop"]
