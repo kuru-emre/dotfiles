@@ -1,7 +1,16 @@
-auto_env = true  # Auto-activates unix, linux/macos, and linux-x64/arm64
-env_conf_d = true  # Makes conf.d/<name>.<env>.toml load only when <env> is active
+# ~/.config/mise/miserc.toml
+auto_env = true
+env_conf_d = true
 
 [env_sets]
-server = ["base"]
-desktop = ["base", "desktop"]
-work-desktop = ["base", "desktop", "work"]
+# Base profiles
+linux-server = ["base", "linux-server"]
+macos-server = ["base", "macos-server"]
+
+# Desktop profiles
+linux-desktop = ["base", "desktop", "linux-desktop"]
+macos-desktop = ["base", "desktop", "macos-desktop"]
+
+# Work profiles
+work-linux-desktop = ["base", "desktop", "linux-desktop", "work", "work-linux-desktop"]
+work-macos-desktop = ["base", "desktop", "macos-desktop", "work", "work-macos-desktop"]
