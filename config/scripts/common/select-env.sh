@@ -15,7 +15,7 @@ esac
 
 echo "No miserc.local.toml found. Select machine profile:"
 
-select profile in "base" "desktop" "work-desktop" "custom"; do
+select profile in "base" "desktop" "work-desktop"; do
   case "$profile" in
     base)
       SELECTED_ENV="${OS}-base"
@@ -29,32 +29,13 @@ select profile in "base" "desktop" "work-desktop" "custom"; do
       SELECTED_ENV="work-${OS}-desktop"
       break
       ;;
-    custom)
-      read -rp "Enter comma-separated environments/sets: " RAW_ENV
-      # Convert "a, b" into TOML array elements: "a", "b"
-      SELECTED_ENV=$(echo "$RAW_ENV" | awk -F',' '{
-        for (i=1; i<=NF; i++) {
-          gsub(/^[ \t]+|[ \t]+$/, "", $i)
-          if ($i != "") printf "%s\"%s\"", (count++ ? ", " : ""), $i
-        }
-      }')
-      break
-      ;;
     *)
       echo "Invalid choice, try again."
       ;;
   esac
 done
 
-mkdir -p "$(dirname "$LOCAL_RC")"
-
-if [[ "$profile" == "custom" ]]; then
-  printf 'env = [%s]\n' "$SELECTED_ENV" > "$LOCAL_RC"
-else
-  printf 'env = ["%s"]\n' "$SELECTED_ENV" > "$LOCAL_RC"
-fi
-
-echo "Saved $(cat "$LOCAL_RC") to $LOCAL_RC"
+printf 'env = ["%s"]\n' "$SELECTED_ENV" > "$LOCAL_RC"
 
 # Re-apply bootstrap with the newly saved environment
 mise bootstrap
