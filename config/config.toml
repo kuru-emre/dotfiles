@@ -39,6 +39,6 @@ includes = ["{{ mise_config_dir }}/scripts/common", "{{ mise_config_dir }}/scrip
 trusted_config_paths = ["~/.config", "{{ vars.REPOS_DIR }}"]
 history = { sync_interval = "1h", fetch_interval = "6h", watch = { debounce = "10m", reconcile = "30m" } }
 cache_prune_age = "14d"
-
+color_theme = "auto"
 self_update = { auto = true }
 experimental = true
