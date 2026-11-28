@@ -1,5 +1,7 @@
-[tasks."setup-oo7"]
-description = "Initialize and verify oo7 keyring credential"
-skip_if = "test -s oo7.keyring-encryption-password"
-dir = "{{ env.CRED_DIR }}"
-run = "systemd-ask-password -n | systemd-creds --user --name=oo7.keyring-encryption-password encrypt - oo7.keyring-encryption-password"
+#!/usr/bin/env bash
+
+#MISE description = "Initialize oo7 Keyring"
+#MISE skip_if = "[ -s oo7.keyring-encryption-password ]"
+#MISE dir = "{{ env.CRED_DIR }}"
+
+systemd-ask-password -n | systemd-creds --user --name=oo7.keyring-encryption-password encrypt - oo7.keyring-encryption-password
