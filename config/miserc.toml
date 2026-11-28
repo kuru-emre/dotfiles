@@ -11,5 +11,5 @@ linux-desktop = ["linux-base", "desktop", "linux-desktop"]
 macos-desktop = ["macos-base", "desktop", "macos-desktop"]
 
 # Work profiles
-work-linux-desktop = ["base", "desktop", "linux-desktop", "work", "work-linux-desktop"]
-work-macos-desktop = ["base", "desktop", "macos-desktop", "work", "work-macos-desktop"]
+work-linux-desktop = ["linux-desktop", "work", "work-linux-desktop"]
+work-macos-desktop = ["macos-desktop", "work", "work-macos-desktop"]
