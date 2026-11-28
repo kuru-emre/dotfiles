@@ -1,5 +1,4 @@
 #!/usr/bin/env bash
-set -euo pipefail
 
 #MISE description = "Prompt for machine environment set on first run and re-apply bootstrap"
 #MISE env = { LOCAL_RC = "{{ mise_config_dir }}/miserc.local.toml" }

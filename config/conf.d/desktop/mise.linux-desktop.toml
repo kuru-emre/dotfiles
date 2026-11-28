@@ -1,5 +1,5 @@
 [bootstrap.hooks.pre-packages]
-run = "mise run setup-oo7 && mise run setup-keepassxc"
+run = "mise setup-oo7 && mise setup-keepassxc"
 
 [bootstrap.packages]
 "pacman:niri" = "latest"
