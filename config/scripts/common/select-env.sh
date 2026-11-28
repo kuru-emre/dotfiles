@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+
 #MISE description="Prompt for machine environment set on first run and re-apply bootstrap"
 set -euo pipefail
 

@@ -12,7 +12,7 @@ builtin = "history-watch"
 run = "mise decrypt-age"
 
 [task_config]
-includes = ["tasks/common", "tasks/{{ os() }}"]
+includes = ["scripts/common", "scripts/{{ os() }}"]
 
 [dotfiles]
 "~/.config/atuin" = { mode = "track" }
