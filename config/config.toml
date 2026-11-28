@@ -10,6 +10,9 @@ builtin = "history-watch"
 [bootstrap.hooks.post-dotfiles]
 run = "mise decrypt-age"
 
+[bootstrap.hooks.pre-packages]
+run = "mise select-env"
+
 [task_config]
 includes = ["{{ mise_config_dir }}/scripts/common", "{{ mise_config_dir }}/scripts/{{ os() }}"]
 
