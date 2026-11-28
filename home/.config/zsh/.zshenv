@@ -14,4 +14,4 @@ export VISUAL="$EDITOR"
 export PAGER="moor"
 
 # Load tool-specific environment variables
-[[ -f "$ZDOTDIR/env.zsh" ]] && source "$ZDOTDIR/env.zsh"
+source "$ZDOTDIR/confs/env.zsh"
