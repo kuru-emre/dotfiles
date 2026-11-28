@@ -11,6 +11,9 @@ builtin = "history-watch"
 [bootstrap.hooks.post-dotfiles]
 run = "mise decrypt-age"
 
+[task_config]
+includes = ["tasks/common", "tasks/{{ os() }}"]
+
 [dotfiles]
 "~/.config/atuin" = { mode = "track" }
 "~/.config/dankcal" = { mode = "track" }
