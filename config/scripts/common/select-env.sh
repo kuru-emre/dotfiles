@@ -6,7 +6,7 @@
 
 echo "No miserc.local.toml found. Select machine profile (from [env_sets] in miserc.toml):"
 
-select profile in "desktop" "work-desktop" "server" "custom"; do
+select profile in "desktop" "work-desktop" "server"; do
   case "$profile" in
     custom)
       read -rp "Enter comma-separated environments/sets: " SELECTED_ENV
@@ -21,3 +21,6 @@ select profile in "desktop" "work-desktop" "server" "custom"; do
       ;;
   esac
 done
+
+echo "Saving '$SELECTED_ENV' to $LOCAL_RC and applying profile..."
+mise bootstrap -E "$SELECTED_ENV" --save-env
