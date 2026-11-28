@@ -1,4 +1,3 @@
-# ~/.config/mise/miserc.toml
 auto_env = true
 env_conf_d = true
 
