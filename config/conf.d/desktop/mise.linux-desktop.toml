@@ -30,7 +30,7 @@ run = "mise setup-dms"
 "pacman:ttf-noto-nerd" = "latest"
 
 "aur:visual-studio-code-bin" = "latest"
-"aur:brave-bin" = "latest"
+"pacman:brave-bin" = "latest"
 "aur:dux-calendar-bin" = "latest"
 "aur:dux-files-bin" = "latest"
 "aur:dux-search-bin" = "latest"
