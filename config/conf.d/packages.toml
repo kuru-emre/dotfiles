@@ -5,8 +5,6 @@ run = "mise setup-env"
 run = "mise setup-desktop"
 
 [bootstrap.packages]
-# Arch only - base environment
-"pacman:paru" = "latest"
 # Cross-env - base environment
 ouch = "latest"
 nvim = "latest"
