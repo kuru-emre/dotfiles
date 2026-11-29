@@ -28,7 +28,6 @@ zsh-patina = { env = "base", names = { aur = "zsh-patina-bin" } }
 lig = { env = "base", names = { aur = "lig-bin" } }
 
 # Graphical
-
 niri = { os = "linux" }
 greetd = { os = "linux" }
 oo7 = { os = "linux" }
@@ -38,10 +37,13 @@ quickshell = { os = "linux" }
 kimageformats = { os = "linux" }
 qt6-imageformats = { os = "linux" }
 cups-pk-helper = { os = "linux" }
-xdg-desktop-portal-gtk = { os = "linux" }
+
 matugen = { os = "linux" }
 cava = { os = "linux" }
 khal = { os = "linux" }
+
+# Misc
+xdg-desktop-portal-gtk = { os = "linux" }
 
 kitty = "latest"
 brave = "latest"
