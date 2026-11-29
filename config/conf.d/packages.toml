@@ -7,30 +7,30 @@ java = "lts"
 
 [bootstrap.packages]
 # Arch only - base environment
-"pacman:paru" = { env = "base" }
+"pacman:paru" = "latest"
 # Cross-env - base environment
-ouch = { env = "base" }
-nvim = { env = "base" }
-starship = { env = "base" }
-usage = { env = "base" }
-zsh = { env = "base" }
-fzf = { env = "base" }
-zoxide = { env = "base" }
-eza = { env = "base" }
-fd = { env = "base" }
-ripgrep = { env = "base" }
-bat = { env = "base" }
-tealdeer = { env = "base" }
-dust = { env = "base" }
-procs = { env = "base" }
-atuin = { env = "base" }
-git-delta = { env = "base" }
-openssh = { env = "base" }
-moor = { env = "base" }
+ouch = "latest"
+nvim = "latest"
+starship = "latest"
+usage = "latest"
+zsh = "latest"
+fzf = "latest"
+zoxide = "latest"
+eza = "latest"
+fd = "latest"
+ripgrep = "latest"
+bat = "latest"
+tealdeer = "latest"
+dust = "latest"
+procs = "latest"
+atuin = "latest"
+git-delta = "latest"
+openssh = "latest"
+moor = "latest"
 # Packages with different published name
-netbird = { env = "base", names = { aur = "netbird-bin" } }
-zsh-patina = { env = "base", names = { aur = "zsh-patina-bin" } }
-lig = { env = "base", names = { aur = "lig-bin" } }
+netbird = { names = { aur = "netbird-bin" } }
+zsh-patina = { names = { aur = "zsh-patina-bin" } }
+lig = { names = { aur = "lig-bin" } }
 
 # Graphical
 # Only Linux - desktop env
