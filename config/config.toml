@@ -43,6 +43,7 @@ run = "mise decrypt-age"
 trusted_config_paths = ["~/.config", "{{ vars.REPOS_DIR }}"]
 history = { sync_interval = "1h", fetch_interval = "6h", watch = { debounce = "10m", reconcile = "30m" } }
 cache_prune_age = "14d"
+write_targets = { dotfiles = "conf.d/dotfiles.toml", packages = "conf.d/packages.toml", tools = "conf.d/tools.toml" }
 color_theme = "auto"
 sops.strict = false
 disable_update_warning = true
