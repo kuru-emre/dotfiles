@@ -1,25 +1,25 @@
 [bootstrap.packages]
 # Arch only
-"pacman:paru" = "latest"
-"aur:netbird-bin" = "latest"
-"aur:zsh-patina-bin" = "latest"
-"aur:lig-bin" = "latest"
+"pacman:paru" = { env = "base" }
+"aur:netbird-bin" = { env = "base" }
+"aur:zsh-patina-bin" = { env = "base" }
+"aur:lig-bin" = { env = "base" }
 # Cross-env
-"ouch" = "latest"
-"nvim" = "latest"
-"starship" = "latest"
-"usage" = "latest"
-"zsh" = "latest"
-"fzf" = "latest"
-"zoxide" = "latest"
-"eza" = "latest"
-"fd" = "latest"
-"ripgrep" = "latest"
-"bat" = "latest"
-"tealdeer" = "latest"
-"dust" = "latest"
-"procs" = "latest"
-"atuin" = "latest"
-"git-delta" = "latest"
-"openssh" = "latest"
-"moor" = "latest"
+"ouch" = { env = "base" }
+"nvim" = { env = "base" }
+"starship" = { env = "base" }
+"usage" = { env = "base" }
+"zsh" = { env = "base" }
+"fzf" = { env = "base" }
+"zoxide" = { env = "base" }
+"eza" = { env = "base" }
+"fd" = { env = "base" }
+"ripgrep" = { env = "base" }
+"bat" = { env = "base" }
+"tealdeer" = { env = "base" }
+"dust" = { env = "base" }
+"procs" = { env = "base" }
+"atuin" = { env = "base" }
+"git-delta" = { env = "base" }
+"openssh" = { env = "base" }
+"moor" = { env = "base" }
