@@ -39,7 +39,7 @@ state = "unchanged"
 [bootstrap.services.gazed]
 scope = "system"
 enabled = true
-state = "running"
+state = "unchanged"
 
 [bootstrap.services.dms]
 scope = "user"
