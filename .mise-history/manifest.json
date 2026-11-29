@@ -127,7 +127,15 @@
       "path": "home/.config/xdg-desktop-portal",
       "autosave": true,
       "encrypt": false,
-      "variants": []
+      "variants": [
+        {
+          "os": [
+            "linux "
+          ],
+          "profile": null,
+          "default": false
+        }
+      ]
     },
     {
       "path": "home/.config/zsh",
