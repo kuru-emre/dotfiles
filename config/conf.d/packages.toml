@@ -47,10 +47,10 @@ adw-gtk-theme = { os = "linux" }
 udisks2 = { os = "linux" }
 i2c-tools = { os = "linux" }
 oo7 = { os = "linux" }
+rclone = { os = "linux" }
 
 kitty = { os = "linux" }
 brave = { os = "linux" }
-rclone = { os = "linux" }
 keepassxc = { os = "linux" }
 libreoffice = { os = "linux" }
 papirus-icon-theme = { os = "linux" }
