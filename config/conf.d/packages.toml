@@ -1,0 +1,67 @@
+[bootstrap.hooks.pre-packages]
+run = "mise setup-env"
+
+[bootstrap.hooks.post-packages]
+run = "mise setup-desktop"
+
+[bootstrap.packages]
+# Arch only - base environment
+"pacman:paru" = "latest"
+# Cross-env - base environment
+ouch = "latest"
+nvim = "latest"
+starship = "latest"
+usage = "latest"
+zsh = "latest"
+fzf = "latest"
+zoxide = "latest"
+eza = "latest"
+fd = "latest"
+ripgrep = "latest"
+bat = "latest"
+tealdeer = "latest"
+dust = "latest"
+procs = "latest"
+atuin = "latest"
+git-delta = "latest"
+openssh = "latest"
+moor = "latest"
+age = "latest"
+# Packages with different published name
+netbird = { names = { aur = "netbird-bin" } }
+zsh-patina = { names = { aur = "zsh-patina-bin" } }
+lig = { names = { aur = "lig-bin" } }
+
+# Graphical
+# Only Linux - desktop env
+niri = { os = "linux", env = "desktop" }
+greetd = { os = "linux", env = "desktop" }
+dux-shell = { os = "linux", env = "desktop" }
+dux-gop = { os = "linux", env = "desktop" }
+quickshell = { os = "linux", env = "desktop" }
+kimageformats = { os = "linux", env = "desktop" }
+qt6-imageformats = { os = "linux", env = "desktop" }
+papirus-icon-theme = { os = "linux", env = "desktop" }
+libreoffice = { os = "linux", env = "desktop" }
+matugen = { os = "linux", env = "desktop" }
+cava = { os = "linux", env = "desktop" }
+khal = { os = "linux", env = "desktop" }
+ttf-noto-nerd = { os = "linux", env = "desktop" }
+cups-pk-helper = { os = "linux", env = "desktop" }
+xdg-desktop-portal-gtk = { os = "linux", env = "desktop" }
+adw-gtk-theme = { os = "linux", env = "desktop" }
+udisks2 = { os = "linux", env = "desktop" }
+i2c-tools = { os = "linux", env = "desktop" }
+oo7 = { os = "linux", env = "desktop" }
+# Packages with different published name
+dux-calendar = { os = "linux", env = "desktop", names = { aur = "dux-calendar-bin" } }
+dux-files = { os = "linux", env = "desktop", names = { aur = "dux-files-bin" } }
+dux-search = { os = "linux", env = "desktop", names = { aur = "dux-search-bin" } }
+dux-greeter = { os = "linux", env = "desktop", names = { aur = "dux-greeter-bin" } }
+gaze = { os = "linux", env = "desktop", names = { aur = "gaze-bin" } }
+# Cross-env - desktop env
+code = { env = "desktop", names = { aur = "visual-studio-code-bin" } }
+kitty = { env = "desktop" }
+brave = { env = "desktop" }
+keepassxc = { env = "desktop" }
+rclone = { env = "desktop" }

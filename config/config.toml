@@ -1,0 +1,28 @@
+[vars]
+REPOS_DIR = "~/Repos"
+
+[history.encryption]
+recipients = ["age19udr0n8rg5uy54lxfx4twlhvcpq9aj8nn2qmrmv6j6z8lpcxgveq80unsc"]
+
+[bootstrap.services.mise-history]
+builtin = "history-watch"
+
+[bootstrap.user]
+login_shell = "zsh"
+
+[bootstrap.repos]
+"{{ vars.REPOS_DIR }}/portfolio" = { url = "git@github.com:kuru-emre/portfolio" }
+
+[bootstrap.hooks.pre-dotfiles]
+run = "mise decrypt-age"
+
+[settings]
+trusted_config_paths = ["~/.config", "{{ vars.REPOS_DIR }}"]
+history = { sync_interval = "1h", fetch_interval = "6h", watch = { debounce = "10m", reconcile = "30m" } }
+cache_prune_age = "14d"
+write_targets = { dotfiles = "conf.d/dotfiles.toml", packages = "conf.d/packages.toml", tools = "conf.d/tools.toml" }
+color_theme = "auto"
+sops.strict = false
+disable_update_warning = true
+self_update = { auto = true, minimum_release_age = "0s" }
+experimental = true
