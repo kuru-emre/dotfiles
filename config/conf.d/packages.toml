@@ -47,7 +47,7 @@ dux-search = { os = "linux", env = "desktop", names = { aur = "dux-search-bin" }
 dux-greeter = { os = "linux", env = "desktop", names = { aur = "dux-greeter-bin" } }
 
 # Cross-env - desktop env
-visual-studio-code-bin = {}
+visual-studio-code = { env = "desktop", names = { aur = "visual-studio-code-bin" } }
 kitty = { env = "desktop" }
 brave = { env = "desktop" }
 keepassxc = { env = "desktop" }
