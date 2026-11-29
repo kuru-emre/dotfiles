@@ -30,7 +30,6 @@ lig = { env = "base", names = { aur = "lig-bin" } }
 # Graphical
 niri = { os = "linux" }
 greetd = { os = "linux" }
-oo7 = { os = "linux" }
 dux-shell = { os = "linux" }
 dux-gop = { os = "linux" }
 quickshell = { os = "linux" }
@@ -44,10 +43,9 @@ khal = { os = "linux" }
 
 # Misc
 xdg-desktop-portal-gtk = { os = "linux" }
-
 adw-gtk-theme = { os = "linux" }
-
 udisks2 = { os = "linux" }
+oo7 = { os = "linux" }
 
 kitty = { os = "linux" }
 brave = { os = "linux" }
