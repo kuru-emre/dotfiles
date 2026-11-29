@@ -55,7 +55,7 @@
       "id": "default",
       "name": "Main Bar",
       "enabled": true,
-      "position": 2,
+      "position": 0,
       "screenPreferences": [
         "all"
       ],
@@ -141,7 +141,7 @@
       "bottomGap": 0,
       "attachToScreenEdge": false,
       "followInterfaceStyle": true,
-      "transparency": 1,
+      "transparency": 0.9,
       "surfaceColor": "default",
       "surfaceCustomColor": "#6750A4",
       "widgetFollowInterfaceStyle": true,
@@ -586,7 +586,7 @@
   "rememberLastMode": true,
   "sortAppsAlphabetically": true,
   "spotlightBarShowModeChips": true,
-  "frameThickness": 10,
+  "frameThickness": 12,
   "widgetColorMode": "colorful",
   "widgetBackgroundColor": "default",
   "frameShowOnOverview": true,
@@ -698,5 +698,8 @@
   "showAmPm": false,
   "niriLayoutGapsOverride": 16,
   "niriLayoutBorderSize": -1,
-  "frameMode": "connected"
+  "frameMode": "connected",
+  "frameBarSize": 40,
+  "frameBarInsetPadding": -1,
+  "blurStrength": 0
 }
