@@ -55,7 +55,7 @@
       "id": "default",
       "name": "Main Bar",
       "enabled": true,
-      "position": 0,
+      "position": 2,
       "screenPreferences": [
         "all"
       ],
@@ -694,5 +694,8 @@
   ],
   "clipboardSize": "micro",
   "containerSaturation": 100,
-  "notepadUseMonospace": true
+  "notepadUseMonospace": true,
+  "showAmPm": false,
+  "niriLayoutGapsOverride": 16,
+  "niriLayoutBorderSize": -1
 }
