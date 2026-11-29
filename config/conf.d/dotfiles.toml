@@ -9,7 +9,7 @@
 "~/.config/kitty" = { mode = "track", include = ["kitty.conf"] }
 "~/.config/lig" = { mode = "track" }
 "~/.config/mise" = { mode = "track" }
-"~/.config/niri/shortcuts.kdl" = { mode = "track" }
+"~/.config/niri" = { mode = "track", exclude = ["dms"], variants = [{ os = "linux " }] }
 "~/.config/nvim" = { mode = "track" }
 "~/.config/rclone" = { mode = "track", encrypt = true }
 "~/.config/starship" = { mode = "track" }

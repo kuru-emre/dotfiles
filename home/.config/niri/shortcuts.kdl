@@ -1,6 +1,0 @@
-binds {
-    Mod+E { spawn "code"; }
-    Mod+B { spawn "brave"; }
-    Mod+G { spawn "dfiles"; }
-    Mod+Slash { spawn "keepassxc"; }
-}

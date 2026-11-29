@@ -89,10 +89,21 @@
       "variants": []
     },
     {
-      "path": "home/.config/niri/shortcuts.kdl",
+      "path": "home/.config/niri",
       "autosave": true,
       "encrypt": false,
-      "variants": []
+      "variants": [
+        {
+          "os": [
+            "linux "
+          ],
+          "profile": null,
+          "default": false
+        }
+      ],
+      "exclude": [
+        "dms"
+      ]
     },
     {
       "path": "home/.config/nvim",
