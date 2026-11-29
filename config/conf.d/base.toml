@@ -5,7 +5,7 @@
 "aur:zsh-patina-bin" = "latest"
 "aur:lig-bin" = "latest"
 
-# Cross env
+# Cross-env
 "ouch" = "latest"
 "nvim" = "latest"
 "starship" = "latest"
