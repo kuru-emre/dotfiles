@@ -22,3 +22,13 @@ enabled = true
 scope = "user"
 enabled = true
 command = "zsh-patina start --no-daemon"
+
+[bootstrap.services.dms]
+scope = "user"
+enabled = true
+state = "unchanged"
+
+[bootstrap.services.oo7-daemon]
+scope = "user"
+enabled = true
+state = "running"
