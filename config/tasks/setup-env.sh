@@ -15,3 +15,7 @@ case "$REPLY" in
     printf 'env = []\n' > "$LOCAL_RC"
     ;;
 esac
+
+if command -v pacman >/dev/null 2>&1 && ! command -v paru >/dev/null 2>&1; then
+  sudo pacman -S --needed --noconfirm paru
+fi
