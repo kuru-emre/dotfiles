@@ -1,7 +1,7 @@
 [bootstrap.packages]
 # Arch only - base environment
 "pacman:paru" = { env = "base" }
-"aur:netbird-bin" = { env = "base" }
+netbird = { env = "base", names = { aur = "netbird-bin" } }
 zsh-patina = { env = "base", names = { aur = "zsh-patina-bin" } }
 lig = { env = "base", names = { aur = "lig-bin" } }
 
