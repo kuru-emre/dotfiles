@@ -1,3 +1,10 @@
+[tools]
+bun = "latest"
+node = "latest"
+flutter = "latest"
+python = "latest"
+java = "lts"
+
 [bootstrap.packages]
 # Arch only - base environment
 "pacman:paru" = { env = "base" }
