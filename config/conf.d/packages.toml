@@ -21,6 +21,7 @@ atuin = { env = "base" }
 git-delta = { env = "base" }
 openssh = { env = "base" }
 moor = { env = "base" }
+
 netbird = { env = "base", names = { aur = "netbird-bin" } }
 zsh-patina = { env = "base", names = { aur = "zsh-patina-bin" } }
 lig = { env = "base", names = { aur = "lig-bin" } }
