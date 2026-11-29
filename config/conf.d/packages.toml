@@ -52,6 +52,7 @@ dux-calendar = { os = "linux", env = "desktop", names = { aur = "dux-calendar-bi
 dux-files = { os = "linux", env = "desktop", names = { aur = "dux-files-bin" } }
 dux-search = { os = "linux", env = "desktop", names = { aur = "dux-search-bin" } }
 dux-greeter = { os = "linux", env = "desktop", names = { aur = "dux-greeter-bin" } }
+gaze = { os = "linux" }
 
 # Cross-env - desktop env
 visual-studio-code = { env = "desktop", names = { aur = "visual-studio-code-bin" } }
@@ -63,4 +64,3 @@ rclone = { env = "desktop" }
 # Misc
 
 # Packages with different published name
-"aur:gaze-bin" = "latest"
