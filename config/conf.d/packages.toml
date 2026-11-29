@@ -1,9 +1,8 @@
-[tools]
-bun = "latest"
-node = "latest"
-flutter = "latest"
-python = "latest"
-java = "lts"
+[bootstrap.hooks.pre-packages]
+run = "mise setup-env"
+
+[bootstrap.hooks.post-packages]
+run = "mise setup-desktop"
 
 [bootstrap.packages]
 # Arch only - base environment
@@ -66,5 +65,9 @@ brave = { env = "desktop" }
 keepassxc = { env = "desktop" }
 rclone = { env = "desktop" }
 
-[bootstrap.hooks.post-packages]
-run = "mise setup-desktop"
+[tools]
+bun = "latest"
+node = "latest"
+flutter = "latest"
+python = "latest"
+java = "lts"
