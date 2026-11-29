@@ -42,6 +42,20 @@
       ]
     },
     {
+      "path": "home/.config/dms",
+      "autosave": true,
+      "encrypt": false,
+      "variants": [
+        {
+          "os": [
+            "linux"
+          ],
+          "profile": null,
+          "default": false
+        }
+      ]
+    },
+    {
       "path": "home/.config/fontconfig",
       "autosave": true,
       "encrypt": false,
@@ -197,6 +211,13 @@
     "home/.config/gh/hosts.yml": 384,
     "home/.config/rclone/rclone.conf": 384,
     "home/.local/share": 488,
-    "home/.ssh": 448
+    "home/.ssh": 448,
+    "home@linux/.config/dms/.changelog-2.1": 428,
+    "home@linux/.config/dms/.firstlaunch": 428,
+    "home@linux/.config/dms/clsettings.json": 428,
+    "home@linux/.config/dms/icc.json": 428,
+    "home@linux/.config/dms/monitors.json": 428,
+    "home@linux/.config/dms/plugins.lock.json": 428,
+    "home@linux/.config/dms/settings.json": 428
   }
 }
