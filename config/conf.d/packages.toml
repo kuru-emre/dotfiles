@@ -42,6 +42,14 @@ libreoffice = { os = "linux", env = "desktop" }
 matugen = { os = "linux", env = "desktop" }
 cava = { os = "linux", env = "desktop" }
 khal = { os = "linux", env = "desktop" }
+# Packages with different published name
+visual-studio-code-bin = {}
+dux-calendar-bin = {}
+dux-files-bin = {}
+dux-search-bin = {}
+dux-greeter-bin = {}
+
+# Cross-env
 
 # Misc
 ttf-noto-nerd = { os = "linux", env = "desktop" }
@@ -52,10 +60,5 @@ udisks2 = { os = "linux", env = "desktop" }
 i2c-tools = { os = "linux", env = "desktop" }
 oo7 = { os = "linux", env = "desktop" }
 rclone = { os = "linux", env = "desktop" }
-
-"aur:visual-studio-code-bin" = "latest"
-"aur:dux-calendar-bin" = "latest"
-"aur:dux-files-bin" = "latest"
-"aur:dux-search-bin" = "latest"
-"aur:dux-greeter-bin" = "latest"
+# Packages with different published name
 "aur:gaze-bin" = "latest"
