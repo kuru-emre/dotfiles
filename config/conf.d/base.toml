@@ -1,4 +1,5 @@
 [bootstrap.packages]
+# Arch only
 "pacman:paru" = "latest"
 "ouch" = "latest"
 "pacman:nvim" = "latest"
