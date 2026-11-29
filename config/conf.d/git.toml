@@ -1,6 +1,3 @@
-[bootstrap.repos]
-"{{ vars.REPOS_DIR }}/portfolio" = { url = "git@github.com:kuru-emre/portfolio" }
-
 [bootstrap.settings.git]
 init.defaultBranch = "main"
 pull.rebase = true
@@ -11,3 +8,6 @@ email = "me@example.com"
 
 [bootstrap.settings.git.url."git@github.com:"]
 insteadOf = "https://github.com/"
+
+[bootstrap.repos]
+"{{ vars.REPOS_DIR }}/portfolio" = { url = "git@github.com:kuru-emre/portfolio" }
