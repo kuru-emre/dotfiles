@@ -42,3 +42,5 @@ if [[ ! -d /etc/greetd/niri ]]; then
 else
   gum style --foreground 3 "↷ Skipping dms-greeter install (/etc/greetd/niri already exists)"
 fi
+
+[ "$(fc-match -f '%{family} %{style}' monospace)" = "NotoSansM Nerd Font Regular" ] || fc-cache -fv
