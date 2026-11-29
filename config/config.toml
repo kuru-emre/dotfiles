@@ -18,7 +18,6 @@ run = "mise decrypt-age"
 
 [task_templates.ui]
 tools = { gum = "latest" }
-env = { GUM_SPIN_SPINNER = "dot", GUM_SPIN_TITLE_FOREGROUND = "4", GUM_CONFIRM_PROMPT_FOREGROUND = "6", GUM_CONFIRM_SELECTED_BACKGROUND = "4" }
 
 [settings]
 trusted_config_paths = ["~/.config", "{{ vars.REPOS_DIR }}"]
