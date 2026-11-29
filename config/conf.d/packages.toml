@@ -36,7 +36,10 @@ quickshell = { os = "linux" }
 kimageformats = { os = "linux" }
 qt6-imageformats = { os = "linux" }
 papirus-icon-theme = { os = "linux" }
-
+kitty = { os = "linux" }
+brave = { os = "linux" }
+keepassxc = { os = "linux" }
+libreoffice = { os = "linux" }
 matugen = { os = "linux" }
 cava = { os = "linux" }
 khal = { os = "linux" }
@@ -50,11 +53,6 @@ udisks2 = { os = "linux" }
 i2c-tools = { os = "linux" }
 oo7 = { os = "linux" }
 rclone = { os = "linux" }
-
-kitty = { os = "linux" }
-brave = { os = "linux" }
-keepassxc = { os = "linux" }
-libreoffice = { os = "linux" }
 
 "aur:visual-studio-code-bin" = "latest"
 "aur:dux-calendar-bin" = "latest"
