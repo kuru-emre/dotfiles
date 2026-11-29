@@ -65,10 +65,3 @@ kitty = { env = "desktop" }
 brave = { env = "desktop" }
 keepassxc = { env = "desktop" }
 rclone = { env = "desktop" }
-
-[tools]
-bun = "latest"
-node = "latest"
-flutter = "latest"
-python = "latest"
-java = "lts"
