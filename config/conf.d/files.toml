@@ -1,2 +1,17 @@
 [bootstrap.directories."~/Gdrive"]
 state = "present"
+
+[bootstrap.files."/etc/iwd/main.conf"]
+content = """
+[General]
+EnableNetworkConfiguration=true
+"""
+state = "present"
+os = "linux"
+
+[bootstrap.files."/etc/bluetooth/main.conf"]
+id = "bluetooth-policy"
+block = """
+[Policy]
+AutoEnable=true
+"""
