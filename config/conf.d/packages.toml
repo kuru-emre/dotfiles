@@ -60,7 +60,3 @@ kitty = { env = "desktop" }
 brave = { env = "desktop" }
 keepassxc = { env = "desktop" }
 rclone = { env = "desktop" }
-
-# Misc
-
-# Packages with different published name
