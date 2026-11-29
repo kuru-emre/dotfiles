@@ -7,7 +7,7 @@ linux-base = ["base", "linux-base"]
 macos-base = ["base", "macos-base"]
 
 # Desktop profiles
-linux-desktop = ["linux-base", "desktop", "linux-desktop"]
+linux-desktop = ["base", "linux-base", "desktop", "linux-desktop"]
 macos-desktop = ["macos-base", "desktop", "macos-desktop"]
 
 # Work profiles
