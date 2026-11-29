@@ -1,6 +1,9 @@
 [bootstrap.hooks.pre-packages]
 run = "mise setup-oo7 && mise setup-keepassxc"
 
+[bootstrap.hooks.post-packages]
+run = "mise setup-dms"
+
 [bootstrap.packages]
 "pacman:niri" = "latest"
 "pacman:greetd" = "latest"
@@ -31,6 +34,7 @@ run = "mise setup-oo7 && mise setup-keepassxc"
 [bootstrap.services.greetd]
 scope = "system"
 enabled = true
+state = "stopped"
 
 [bootstrap.services.gazed]
 scope = "system"
