@@ -697,5 +697,6 @@
   "notepadUseMonospace": true,
   "showAmPm": false,
   "niriLayoutGapsOverride": 16,
-  "niriLayoutBorderSize": -1
+  "niriLayoutBorderSize": -1,
+  "frameMode": "connected"
 }
