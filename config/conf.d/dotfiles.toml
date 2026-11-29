@@ -1,7 +1,7 @@
 [dotfiles]
 "~/.config/atuin" = { mode = "track" }
 "~/.config/dankcal" = { mode = "track", variants = [{ os = "linux " }] }
-"~/.config/dfiles" = { mode = "track" }
+"~/.config/dfiles" = { mode = "track", variants = [{ os = "linux " }] }
 "~/.config/fontconfig" = { mode = "track" }
 "~/.config/gh" = { mode = "track" }
 "~/.config/git" = { mode = "track" }
