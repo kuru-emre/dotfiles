@@ -13,8 +13,8 @@ login_shell = "zsh"
 [bootstrap.repos]
 "{{ vars.REPOS_DIR }}/portfolio" = { url = "git@github.com:kuru-emre/portfolio" }
 
-[bootstrap.settings.git.url."git@github.com:"]
-insteadOf = "https://github.com/"
+[bootstrap.hooks.pre-dotfiles]
+run = "mise decrypt-age"
 
 [dotfiles]
 "~/.config/atuin" = { mode = "track" }
