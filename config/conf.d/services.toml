@@ -3,6 +3,11 @@
 scope = "system"
 enabled = true
 
+[bootstrap.services.iwd]
+scope = "system"
+enabled = true
+state = "running"
+
 [bootstrap.services.greetd]
 scope = "system"
 enabled = true
