@@ -2,7 +2,8 @@
 export ATUIN_CONFIG_DIR="$XDG_CONFIG_HOME/atuin"
 export ATUIN_HOME="$XDG_DATA_HOME/atuin"
 export STARSHIP_CONFIG="$XDG_CONFIG_HOME/starship/config.toml"
-export DMS_PRIVESC="sudo"
+export MISE_AUTO_ENV=1
+export MISE_ENV_CONF_D=1
 # Languages & Package Managers
 export CARGO_HOME="$XDG_DATA_HOME/cargo"
 export RUSTUP_HOME="$XDG_DATA_HOME/rustup"
