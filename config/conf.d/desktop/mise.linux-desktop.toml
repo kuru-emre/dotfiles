@@ -20,7 +20,7 @@ run = "mise setup-dms"
 "pacman:khal" = "latest"
 
 "pacman:kitty" = "latest"
-"pacman:brave-bin" = "latest"
+"pacman:brave" = "latest"
 "pacman:udisks2" = "latest"
 "pacman:i2c-tools" = "latest"
 "pacman:rclone" = "latest"
