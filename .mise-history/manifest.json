@@ -89,6 +89,12 @@
       "variants": []
     },
     {
+      "path": "home/.config/xdg-desktop-portal",
+      "autosave": true,
+      "encrypt": false,
+      "variants": []
+    },
+    {
       "path": "home/.config/zsh",
       "autosave": true,
       "encrypt": false,

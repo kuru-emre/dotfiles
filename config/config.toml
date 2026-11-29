@@ -31,6 +31,7 @@ includes = ["{{ mise_config_dir }}/scripts/common", "{{ mise_config_dir }}/scrip
 "~/.config/nvim" = { mode = "track" }
 "~/.config/rclone" = { mode = "track", encrypt = true }
 "~/.config/starship" = { mode = "track" }
+"~/.config/xdg-desktop-portal" = { mode = "track" }
 "~/.config/zsh" = { mode = "track", exclude = ["*.zwc"] }
 "~/.config/zsh-patina" = { mode = "track" }
 "~/.local/bin" = { mode = "track", exclude = ["mise"] }
