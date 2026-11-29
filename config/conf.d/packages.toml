@@ -23,10 +23,8 @@ openssh = { env = "base" }
 moor = { env = "base" }
 
 # ==========================================
-# SECTION TITLE
+# PACKAGES WITH DIFFERENT PUBLISHED NAMES
 # ==========================================
-
-# Packages with different published name
 netbird = { env = "base", names = { aur = "netbird-bin" } }
 zsh-patina = { env = "base", names = { aur = "zsh-patina-bin" } }
 lig = { env = "base", names = { aur = "lig-bin" } }
