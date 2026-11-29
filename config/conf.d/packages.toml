@@ -2,6 +2,9 @@
 # Arch only - base environment
 "pacman:paru" = { env = "base" }
 
+# ==========================================
+# CROSS-ENV Packages
+# ==========================================
 # Cross-env - base environment
 ouch = { env = "base" }
 nvim = { env = "base" }
@@ -23,7 +26,7 @@ openssh = { env = "base" }
 moor = { env = "base" }
 
 # ==========================================
-# PACKAGES WITH DIFFERENT PUBLISHED NAMES
+# Packages with Different Published Names
 # ==========================================
 netbird = { env = "base", names = { aur = "netbird-bin" } }
 zsh-patina = { env = "base", names = { aur = "zsh-patina-bin" } }
