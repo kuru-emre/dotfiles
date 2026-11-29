@@ -49,7 +49,7 @@ dux-files-bin = {}
 dux-search-bin = {}
 dux-greeter-bin = {}
 
-# Cross-env
+# Cross-env - desktop env
 
 # Misc
 ttf-noto-nerd = { os = "linux", env = "desktop" }
