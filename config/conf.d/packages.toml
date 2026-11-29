@@ -3,7 +3,7 @@
 "pacman:paru" = { env = "base" }
 "aur:netbird-bin" = { env = "base" }
 "aur:zsh-patina-bin" = { env = "base" }
-lig = { env = "base", names = {} }
+lig = { env = "base", names = { aur = "lig-bin" } }
 
 # Cross-env - base environment
 ouch = { env = "base" }
