@@ -16,7 +16,7 @@ login_shell = "zsh"
 [bootstrap.hooks.pre-dotfiles]
 run = "mise decrypt-age"
 
-[task_templates]
+[task_templates.ui]
 tools = { gum = "latest" }
 
 [settings]
