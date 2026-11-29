@@ -13,5 +13,5 @@ os = "linux"
 id = "bluetooth-policy"
 block = """
 [Policy]
-AutoEnable=true
+AutoEnable=false
 """
