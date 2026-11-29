@@ -8,7 +8,7 @@ recipients = ["age19udr0n8rg5uy54lxfx4twlhvcpq9aj8nn2qmrmv6j6z8lpcxgveq80unsc"]
 builtin = "history-watch"
 
 [bootstrap.hooks.pre-defaults]
-run = "mise select-env"
+run = "mise setup-env"
 
 [bootstrap.user]
 login_shell = "zsh"
