@@ -1,5 +1,4 @@
 # System Services
-
 [bootstrap.services."netbird@main"]
 scope = "system"
 enabled = true
