@@ -2,7 +2,7 @@
 # Arch only - base environment
 "pacman:paru" = { env = "base" }
 "aur:netbird-bin" = { env = "base" }
-"aur:zsh-patina-bin" = { env = "base", names = { aur = "zsh-patina-bin" } }
+zsh-patina = { env = "base", names = { aur = "zsh-patina-bin" } }
 lig = { env = "base", names = { aur = "lig-bin" } }
 
 # Cross-env - base environment
