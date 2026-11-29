@@ -288,7 +288,7 @@
         "displayPreferences": [
           "all"
         ],
-        "format": "long",
+        "format": "short",
         "colorMode": "primary",
         "customColor": "#ffffff"
       }
@@ -403,7 +403,7 @@
         "displayPreferences": [
           "all"
         ],
-        "format": "long",
+        "format": "short",
         "colorMode": "primary",
         "customColor": "#ffffff"
       }
