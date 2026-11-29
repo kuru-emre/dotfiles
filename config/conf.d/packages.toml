@@ -5,7 +5,6 @@
 # ==========================================
 # CROSS-ENV Packages
 # ==========================================
-# Cross-env - base environment
 ouch = { env = "base" }
 nvim = { env = "base" }
 starship = { env = "base" }
