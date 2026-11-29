@@ -14,15 +14,26 @@ for file in "$CONF_DIR"/*.toml; do
   [[ " ${profiles[*]} " == *" $name "* ]] || profiles+=("$name")
 done
 
-echo "No miserc.local.toml found. Select machine profile:"
+echo "No miserc.local.toml found. Select machine profiles (e.g. 1 2):"
 
-select profile in "${profiles[@]}"; do
-  if [ -n "$profile" ]; then
-    SELECTED_ENV="$profile"
+select _ in "${profiles[@]}"; do
+  selected=()
+  valid=true
+  for num in $REPLY; do
+    if [[ "$num" =~ ^[0-9]+$ ]] && [ "$num" -ge 1 ] && [ "$num" -le "${#profiles[@]}" ]; then
+      selected+=("\"${profiles[$((num-1))]}\"")
+    else
+      valid=false
+      break
+    fi
+  done
+
+  if $valid && [ ${#selected[@]} -gt 0 ]; then
     break
   else
     echo "Invalid choice, try again."
   fi
 done
 
-printf 'env = ["%s"]\n' "$SELECTED_ENV" > "$LOCAL_RC"
+IFS=", "
+printf 'env = [%s]\n' "${selected[*]}" > "$LOCAL_RC"
