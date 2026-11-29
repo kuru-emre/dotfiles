@@ -6,44 +6,39 @@
 
 set -euo pipefail
 
-info() { printf "${BLUE}::${RESET} %s\n" "$1"; }
-skip() { printf "${YELLOW}↷ Skipping:${RESET} %s ${DIM}(%s)${RESET}\n" "$1" "$2"; }
-done_msg() { printf "${GREEN}✓ Done:${RESET} %s\n" "$1"; }
-
 CRED_DIR="${XDG_CONFIG_HOME:-$HOME/.config}/credstore.encrypted"
 mkdir -p "$CRED_DIR"
 
 if [[ ! -s "$CRED_DIR/keepassxc-pw" ]]; then
-  info "Encrypting keepassxc-pw..."
+  gum style --foreground 4 ":: Encrypting keepassxc-pw..."
   systemd-ask-password -n "KeePassXC database password:" | \
     systemd-creds --user --name=keepassxc-pw encrypt - "$CRED_DIR/keepassxc-pw"
-  done_msg "keepassxc-pw created"
+  gum style --foreground 2 "✓ keepassxc-pw created"
 else
-  skip "keepassxc-pw" "already exists"
+  gum style --foreground 3 "↷ Skipping keepassxc-pw (already exists)"
 fi
 
 if [[ ! -s "$CRED_DIR/oo7.keyring-encryption-password" ]]; then
-  info "Encrypting oo7.keyring-encryption-password..."
+  gum style --foreground 4 ":: Encrypting oo7.keyring-encryption-password..."
   systemd-ask-password -n "oo7 keyring encryption password:" | \
     systemd-creds --user --name=oo7.keyring-encryption-password encrypt - "$CRED_DIR/oo7.keyring-encryption-password"
-  done_msg "oo7.keyring-encryption-password created"
+  gum style --foreground 2 "✓ oo7.keyring-encryption-password created"
 else
-  skip "oo7.keyring-encryption-password" "already exists"
+  gum style --foreground 3 "↷ Skipping oo7.keyring-encryption-password (already exists)"
 fi
 
-# Deploy Niri/Kitty DMS fragments & bind dms.service to niri.service without prompts
 if [[ ! -d ~/.config/dms ]]; then
-  info "Running DMS headless setup..."
-  dms setup headless --compositor niri --terminal kitty --skip-existing
-  done_msg "DMS setup complete"
+  gum spin --title "Running DMS headless setup..." -- \
+    dms setup headless --compositor niri --terminal kitty --skip-existing
+  gum style --foreground 2 "✓ DMS setup complete"
 else
-  skip "DMS setup" "~/.config/dms already exists"
+  gum style --foreground 3 "↷ Skipping DMS setup (~/.config/dms already exists)"
 fi
 
 if [[ ! -d /etc/greetd/niri ]]; then
-  info "Installing dms-greeter..."
-  dms-greeter install --yes
-  done_msg "dms-greeter installed"
+  gum spin --title "Installing dms-greeter..." -- \
+    dms-greeter install --yes
+  gum style --foreground 2 "✓ dms-greeter installed"
 else
-  skip "dms-greeter install" "/etc/greetd/niri already exists"
+  gum style --foreground 3 "↷ Skipping dms-greeter install (/etc/greetd/niri already exists)"
 fi

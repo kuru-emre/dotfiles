@@ -7,26 +7,21 @@
 
 set -euo pipefail
 
-printf "${BLUE}::${RESET} No miserc.local.toml found.\n"
-read -rp "Enable desktop environment? [y/N] " REPLY
+gum style --foreground 4 ":: No miserc.local.toml found."
 
-case "$REPLY" in
-  [yY]|[yY][eE][sS])
-    printf 'env = ["desktop"]\n' > "$LOCAL_RC"
-    printf "${GREEN}✓ Done:${RESET} Enabled desktop environment in miserc.local.toml\n"
-    ;;
-  *)
-    printf 'env = []\n' > "$LOCAL_RC"
-    printf "${GREEN}✓ Done:${RESET} Created miserc.local.toml with default environments\n"
-    ;;
-esac
+if gum confirm --default=false "Enable desktop environment?"; then
+  printf 'env = ["desktop"]\n' > "$LOCAL_RC"
+  gum style --foreground 2 "✓ Enabled desktop environment in miserc.local.toml"
+else
+  printf 'env = []\n' > "$LOCAL_RC"
+  gum style --foreground 2 "✓ Created miserc.local.toml with default environments"
+fi
 
 if ! command -v pacman >/dev/null 2>&1; then
-  printf "${YELLOW}↷ Skipping:${RESET} paru install ${DIM}(not an Arch-based system)${RESET}\n"
+  gum style --foreground 3 "↷ Skipping paru install (not an Arch-based system)"
 elif command -v paru >/dev/null 2>&1; then
-  printf "${YELLOW}↷ Skipping:${RESET} paru install ${DIM}(paru is already installed)${RESET}\n"
+  gum style --foreground 3 "↷ Skipping paru install (already installed)"
 else
-  printf "${BLUE}::${RESET} Installing paru via pacman...\n"
-  sudo pacman -S --needed --noconfirm paru
-  printf "${GREEN}✓ Done:${RESET} paru installed\n"
+  gum spin --title "Installing paru via pacman..." -- sudo pacman -S --needed --noconfirm paru
+  gum style --foreground 2 "✓ paru installed"
 fi
