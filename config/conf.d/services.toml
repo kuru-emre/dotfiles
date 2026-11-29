@@ -1,1 +1,8 @@
 # System Services
+[bootstrap.services.ssh-agent]
+scope = "user"
+enabled = true
+
+[bootstrap.services."netbird@main"]
+scope = "system"
+enabled = true
