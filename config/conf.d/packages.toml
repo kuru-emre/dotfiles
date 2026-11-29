@@ -59,7 +59,6 @@ dux-files = { os = "linux", env = "desktop", names = { aur = "dux-files-bin" } }
 dux-search = { os = "linux", env = "desktop", names = { aur = "dux-search-bin" } }
 dux-greeter = { os = "linux", env = "desktop", names = { aur = "dux-greeter-bin" } }
 gaze = { os = "linux", env = "desktop", names = { aur = "gaze-bin" } }
-
 # Cross-env - desktop env
 visual-studio-code = { env = "desktop", names = { aur = "visual-studio-code-bin" } }
 kitty = { env = "desktop" }
