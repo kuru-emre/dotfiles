@@ -40,10 +40,10 @@ matugen = { os = "linux", env = "desktop" }
 cava = { os = "linux", env = "desktop" }
 khal = { os = "linux", env = "desktop" }
 # Packages with different published name
-dux-calendar-bin = {}
-dux-files-bin = {}
-dux-search-bin = {}
-dux-greeter-bin = {}
+dux-calendar = { os = "linux", env = "desktop", names = { aur = "dux-calendar-bin" } }
+dux-files = { os = "linux", env = "desktop", names = { aur = "dux-files-bin" } }
+dux-search = { os = "linux", env = "desktop", names = { aur = "dux-search-bin" } }
+dux-greeter = { os = "linux", env = "desktop", names = { aur = "dux-greeter-bin" } }
 
 # Cross-env - desktop env
 visual-studio-code-bin = {}
