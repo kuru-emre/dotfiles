@@ -7,3 +7,8 @@ enabled = true
 [bootstrap.services.ssh-agent]
 scope = "user"
 enabled = true
+
+[bootstrap.services.zsh-patina]
+scope = "user"
+enabled = true
+command = "zsh-patina start --no-daemon"
