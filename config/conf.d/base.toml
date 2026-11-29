@@ -4,7 +4,6 @@
 "aur:netbird-bin" = "latest"
 "aur:zsh-patina-bin" = "latest"
 "aur:lig-bin" = "latest"
-
 # Cross-env
 "ouch" = "latest"
 "nvim" = "latest"
