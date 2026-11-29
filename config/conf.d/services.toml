@@ -8,6 +8,11 @@ scope = "system"
 enabled = true
 state = "unchanged"
 
+[bootstrap.services.gazed]
+scope = "system"
+enabled = true
+state = "unchanged"
+
 # User services
 [bootstrap.services.ssh-agent]
 scope = "user"
