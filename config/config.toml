@@ -13,6 +13,12 @@ run = "mise select-env"
 [bootstrap.user]
 login_shell = "zsh"
 
+[bootstrap.repos]
+"{{ vars.REPOS_DIR }}/portfolio" = { url = "git@github.com:kuru-emre/portfolio" }
+
+[bootstrap.settings.git.url."git@github.com:"]
+insteadOf = "https://github.com/"
+
 [dotfiles]
 "~/.config/atuin" = { mode = "track" }
 "~/.config/dankcal" = { mode = "track" }
@@ -42,5 +48,5 @@ history = { sync_interval = "1h", fetch_interval = "6h", watch = { debounce = "1
 cache_prune_age = "14d"
 color_theme = "auto"
 disable_update_warning = true
-self_update = { auto = true }
+self_update = { auto = true, minimum_release_age = "0s" }
 experimental = true
