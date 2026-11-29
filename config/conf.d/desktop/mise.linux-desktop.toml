@@ -40,6 +40,7 @@ state = "running"
 [bootstrap.services.dms]
 scope = "user"
 enabled = true
+state = "stopped"
 
 [bootstrap.services.oo7-daemon]
 scope = "user"
