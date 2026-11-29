@@ -1,6 +1,6 @@
 [bootstrap.packages]
 "pacman:paru" = "latest"
-"pacman:ouch" = "latest"
+"ouch" = "latest"
 "pacman:nvim" = "latest"
 "pacman:starship" = "latest"
 "pacman:usage" = "latest"
