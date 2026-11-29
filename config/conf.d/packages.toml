@@ -1,11 +1,11 @@
 [bootstrap.packages]
 # Arch only - base environment
 "pacman:paru" = { env = "base" }
+"aur:netbird-bin" = { env = "base" }
+"aur:zsh-patina-bin" = { env = "base" }
+"aur:lig-bin" = { env = "base" }
 
 # Cross-env - base environment
-"netbird" = { env = "base" }
-"zsh-patina" = { env = "base" }
-"lig" = { env = "base" }
 "ouch" = { env = "base" }
 "nvim" = { env = "base" }
 "starship" = { env = "base" }
