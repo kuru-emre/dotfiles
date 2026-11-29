@@ -30,7 +30,7 @@
     "fontWeight": 400,
     "language": "",
     "lastView": "month",
-    "mergeDuplicateEvents": false,
+    "mergeDuplicateEvents": true,
     "monoFontFamily": "",
     "monthEventTitleLines": 1,
     "monthShowAllEvents": false,
