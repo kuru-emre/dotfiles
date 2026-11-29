@@ -696,7 +696,7 @@
   "containerSaturation": 100,
   "notepadUseMonospace": true,
   "showAmPm": false,
-  "niriLayoutGapsOverride": 16,
+  "niriLayoutGapsOverride": -1,
   "niriLayoutBorderSize": -1,
   "frameMode": "connected",
   "frameBarSize": 40,
