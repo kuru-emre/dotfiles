@@ -35,7 +35,6 @@ quickshell = { os = "linux", env = "desktop" }
 kimageformats = { os = "linux", env = "desktop" }
 qt6-imageformats = { os = "linux", env = "desktop" }
 papirus-icon-theme = { os = "linux", env = "desktop" }
-keepassxc = { os = "linux", env = "desktop" }
 libreoffice = { os = "linux", env = "desktop" }
 matugen = { os = "linux", env = "desktop" }
 cava = { os = "linux", env = "desktop" }
@@ -50,6 +49,7 @@ dux-greeter-bin = {}
 visual-studio-code-bin = {}
 kitty = { env = "desktop" }
 brave = { env = "desktop" }
+keepassxc = { env = "desktop" }
 
 # Misc
 ttf-noto-nerd = { os = "linux", env = "desktop" }
