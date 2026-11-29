@@ -1,6 +1,6 @@
 [dotfiles]
 "~/.config/atuin" = { mode = "track" }
-"~/.config/dankcal" = { mode = "track" }
+"~/.config/dankcal" = { mode = "track", variants = [{ os = "linux " }] }
 "~/.config/dfiles" = { mode = "track" }
 "~/.config/fontconfig" = { mode = "track" }
 "~/.config/gh" = { mode = "track" }
@@ -20,3 +20,6 @@
 "~/.local/share/wallpapers" = { mode = "track" }
 "~/.ssh" = { mode = "track", exclude = ["agent", "known_hosts"] }
 "~/.zshenv" = { source = "~/.config/zsh/.zshenv", mode = "symlink" }
+
+# Variants
+#
