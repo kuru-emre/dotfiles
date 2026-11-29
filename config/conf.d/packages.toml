@@ -22,6 +22,10 @@ git-delta = { env = "base" }
 openssh = { env = "base" }
 moor = { env = "base" }
 
+# ==========================================
+# SECTION TITLE
+# ==========================================
+
 # Packages with different published name
 netbird = { env = "base", names = { aur = "netbird-bin" } }
 zsh-patina = { env = "base", names = { aur = "zsh-patina-bin" } }
