@@ -21,16 +21,3 @@
 "aur:netbird-bin" = "latest"
 "aur:zsh-patina-bin" = "latest"
 "aur:lig-bin" = "latest"
-
-[bootstrap.services.ssh-agent]
-scope = "user"
-enabled = true
-
-[bootstrap.services."netbird@main"]
-scope = "system"
-enabled = true
-
-[bootstrap.services.zsh-patina]
-scope = "user"
-enabled = true
-command = "zsh-patina start --no-daemon"
