@@ -26,7 +26,7 @@ openssh = { env = "base" }
 moor = { env = "base" }
 
 # ==========================================
-# Packages with Different Published Names
+# Packages With Different Published Names
 # ==========================================
 netbird = { env = "base", names = { aur = "netbird-bin" } }
 zsh-patina = { env = "base", names = { aur = "zsh-patina-bin" } }
