@@ -51,6 +51,7 @@ visual-studio-code = { env = "desktop", names = { aur = "visual-studio-code-bin"
 kitty = { env = "desktop" }
 brave = { env = "desktop" }
 keepassxc = { env = "desktop" }
+rclone = { env = "desktop" }
 
 # Misc
 ttf-noto-nerd = { os = "linux", env = "desktop" }
@@ -60,6 +61,5 @@ adw-gtk-theme = { os = "linux", env = "desktop" }
 udisks2 = { os = "linux", env = "desktop" }
 i2c-tools = { os = "linux", env = "desktop" }
 oo7 = { os = "linux", env = "desktop" }
-rclone = { os = "linux", env = "desktop" }
 # Packages with different published name
 "aur:gaze-bin" = "latest"
