@@ -16,7 +16,5 @@ path=(
 )
 export PATH
 
-export QS_ICON_THEME="Papirus-Dark"
-
 # SSH Agent socket (imported into systemd/GUI apps by niri-session)
 export SSH_AUTH_SOCK="$XDG_RUNTIME_DIR/ssh-agent.socket"
