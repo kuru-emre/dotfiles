@@ -165,7 +165,15 @@
       "path": "home/.local/share/wallpapers",
       "autosave": true,
       "encrypt": false,
-      "variants": []
+      "variants": [
+        {
+          "os": [
+            "linux "
+          ],
+          "profile": null,
+          "default": false
+        }
+      ]
     },
     {
       "path": "home/.ssh",

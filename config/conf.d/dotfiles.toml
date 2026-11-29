@@ -1,25 +1,23 @@
 [dotfiles]
 "~/.config/atuin" = { mode = "track" }
-"~/.config/dankcal" = { mode = "track", variants = [{ os = "linux " }] }
-"~/.config/dfiles" = { mode = "track", variants = [{ os = "linux " }] }
-"~/.config/fontconfig" = { mode = "track", variants = [{ os = "linux " }] }
 "~/.config/gh" = { mode = "track" }
 "~/.config/git" = { mode = "track" }
 "~/.config/keepassxc" = { mode = "track", encrypt = true }
 "~/.config/kitty" = { mode = "track", include = ["kitty.conf"] }
 "~/.config/lig" = { mode = "track" }
 "~/.config/mise" = { mode = "track" }
-"~/.config/niri" = { mode = "track", exclude = ["dms"], variants = [{ os = "linux " }] }
 "~/.config/nvim" = { mode = "track" }
 "~/.config/rclone" = { mode = "track", encrypt = true }
 "~/.config/starship" = { mode = "track" }
-"~/.config/xdg-desktop-portal" = { mode = "track", variants = [{ os = "linux " }] }
 "~/.config/zsh" = { mode = "track", exclude = ["*.zwc"] }
 "~/.config/zsh-patina" = { mode = "track" }
 "~/.local/bin" = { mode = "track", exclude = ["mise"] }
-"~/.local/share/wallpapers" = { mode = "track" }
 "~/.ssh" = { mode = "track", exclude = ["agent", "known_hosts"] }
 "~/.zshenv" = { source = "~/.config/zsh/.zshenv", mode = "symlink" }
-
 # Variants
-#
+"~/.config/dankcal" = { mode = "track", variants = [{ os = "linux " }] }
+"~/.config/dfiles" = { mode = "track", variants = [{ os = "linux " }] }
+"~/.config/fontconfig" = { mode = "track", variants = [{ os = "linux " }] }
+"~/.config/niri" = { mode = "track", exclude = ["dms"], variants = [{ os = "linux " }] }
+"~/.config/xdg-desktop-portal" = { mode = "track", variants = [{ os = "linux " }] }
+"~/.local/share/wallpapers" = { mode = "track", variants = [{ os = "linux " }] }
