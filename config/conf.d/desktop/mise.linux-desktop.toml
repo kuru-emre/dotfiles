@@ -34,7 +34,7 @@ run = "mise setup-dms"
 [bootstrap.services.greetd]
 scope = "system"
 enabled = true
-state = "stopped"
+state = "unchanged"
 
 [bootstrap.services.gazed]
 scope = "system"
@@ -44,7 +44,7 @@ state = "running"
 [bootstrap.services.dms]
 scope = "user"
 enabled = true
-state = "stopped"
+state = "unchanged"
 
 [bootstrap.services.oo7-daemon]
 scope = "user"
