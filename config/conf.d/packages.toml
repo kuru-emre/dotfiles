@@ -45,16 +45,18 @@ khal = { os = "linux" }
 # Misc
 xdg-desktop-portal-gtk = { os = "linux" }
 
-kitty = "latest"
-brave = "latest"
-udisks2 = "latest"
-i2c-tools = "latest"
-rclone = "latest"
-keepassxc = "latest"
-libreoffice = "latest"
-adw-gtk-theme = "latest"
-papirus-icon-theme = "latest"
-ttf-noto-nerd = "latest"
+adw-gtk-theme = { os = "linux" }
+
+udisks2 = { os = "linux" }
+
+kitty = { os = "linux" }
+brave = { os = "linux" }
+i2c-tools = { os = "linux" }
+rclone = { os = "linux" }
+keepassxc = { os = "linux" }
+libreoffice = { os = "linux" }
+papirus-icon-theme = { os = "linux" }
+ttf-noto-nerd = { os = "linux" }
 
 "aur:visual-studio-code-bin" = "latest"
 "aur:dux-calendar-bin" = "latest"
