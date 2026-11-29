@@ -5,12 +5,13 @@
 "aur:zsh-patina-bin" = "latest"
 "aur:lig-bin" = "latest"
 
+# Cross env
 "ouch" = "latest"
-"pacman:nvim" = "latest"
-"pacman:starship" = "latest"
-"pacman:usage" = "latest"
-"pacman:zsh" = "latest"
-"pacman:fzf" = "latest"
+"nvim" = "latest"
+"starship" = "latest"
+"usage" = "latest"
+"zsh" = "latest"
+"fzf" = "latest"
 "pacman:zoxide" = "latest"
 "pacman:eza" = "latest"
 "pacman:fd" = "latest"
