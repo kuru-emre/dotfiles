@@ -26,6 +26,7 @@ atuin = "latest"
 git-delta = "latest"
 openssh = "latest"
 moor = "latest"
+age = "latest"
 # Packages with different published name
 netbird = { names = { aur = "netbird-bin" } }
 zsh-patina = { names = { aur = "zsh-patina-bin" } }
