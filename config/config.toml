@@ -17,7 +17,8 @@ login_shell = "zsh"
 run = "mise decrypt-age"
 
 [task_templates.ui]
-env = { YELLOW = '\033[0;33m', GREEN = '\033[0;32m', BLUE = '\033[0;34m', DIM = '\033[2m', RESET = '\033[0m' }
+tools = { gum = "latest" }
+env = { GUM_SPIN_SPINNER = "dot", GUM_SPIN_TITLE_FOREGROUND = "4", GUM_CONFIRM_PROMPT_FOREGROUND = "6", GUM_CONFIRM_SELECTED_BACKGROUND = "4" }
 
 [settings]
 trusted_config_paths = ["~/.config", "{{ vars.REPOS_DIR }}"]
