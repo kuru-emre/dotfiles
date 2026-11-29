@@ -27,19 +27,19 @@ netbird = { env = "base", names = { aur = "netbird-bin" } }
 zsh-patina = { env = "base", names = { aur = "zsh-patina-bin" } }
 lig = { env = "base", names = { aur = "lig-bin" } }
 
-niri = "latest"
-greetd = "latest"
-oo7 = "latest"
-dux-shell = "latest"
-dux-gop = "latest"
-quickshell = "latest"
-kimageformats = "latest"
-qt6-imageformats = "latest"
-cups-pk-helper = "latest"
-xdg-desktop-portal-gtk = "latest"
-matugen = "latest"
-cava = "latest"
-khal = "latest"
+niri = { os = "linux" }
+greetd = { os = "linux" }
+oo7 = { os = "linux" }
+dux-shell = { os = "linux" }
+dux-gop = { os = "linux" }
+quickshell = { os = "linux" }
+kimageformats = { os = "linux" }
+qt6-imageformats = { os = "linux" }
+cups-pk-helper = { os = "linux" }
+xdg-desktop-portal-gtk = { os = "linux" }
+matugen = { os = "linux" }
+cava = { os = "linux" }
+khal = { os = "linux" }
 
 kitty = "latest"
 brave = "latest"
