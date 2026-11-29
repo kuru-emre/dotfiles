@@ -42,5 +42,5 @@ history = { sync_interval = "1h", fetch_interval = "6h", watch = { debounce = "1
 cache_prune_age = "14d"
 color_theme = "auto"
 disable_update_warning = true
-self_update = { auto = true }
+self_update = { auto = true, minimum_release_age = "0" }
 experimental = true
