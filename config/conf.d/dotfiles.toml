@@ -2,7 +2,7 @@
 "~/.config/atuin" = { mode = "track" }
 "~/.config/dankcal" = { mode = "track", variants = [{ os = "linux " }] }
 "~/.config/dfiles" = { mode = "track", variants = [{ os = "linux " }] }
-"~/.config/dms" = { mode = "track", variants = [{ os = "linux" }] }
+"~/.config/dms" = { mode = "track", include = ["clsettings.json", "settings.json"], variants = [{ os = "linux" }] }
 "~/.config/fontconfig" = { mode = "track", variants = [{ os = "linux " }] }
 "~/.config/gh" = { mode = "track" }
 "~/.config/git" = { mode = "track" }
