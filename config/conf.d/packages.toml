@@ -67,3 +67,6 @@ kitty = { env = "desktop" }
 brave = { env = "desktop" }
 keepassxc = { env = "desktop" }
 rclone = { env = "desktop" }
+
+[bootstrap.hooks.post-packages]
+run = "mise setup-dms"
