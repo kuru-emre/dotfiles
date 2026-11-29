@@ -45,14 +45,14 @@ cava = { os = "linux", env = "desktop" }
 khal = { os = "linux", env = "desktop" }
 
 # Misc
-ttf-noto-nerd = { os = "linux" }
-cups-pk-helper = { os = "linux" }
-xdg-desktop-portal-gtk = { os = "linux" }
-adw-gtk-theme = { os = "linux" }
-udisks2 = { os = "linux" }
-i2c-tools = { os = "linux" }
-oo7 = { os = "linux" }
-rclone = { os = "linux" }
+ttf-noto-nerd = { os = "linux", env = "desktop" }
+cups-pk-helper = { os = "linux", env = "desktop" }
+xdg-desktop-portal-gtk = { os = "linux", env = "desktop" }
+adw-gtk-theme = { os = "linux", env = "desktop" }
+udisks2 = { os = "linux", env = "desktop" }
+i2c-tools = { os = "linux", env = "desktop" }
+oo7 = { os = "linux", env = "desktop" }
+rclone = { os = "linux", env = "desktop" }
 
 "aur:visual-studio-code-bin" = "latest"
 "aur:dux-calendar-bin" = "latest"
