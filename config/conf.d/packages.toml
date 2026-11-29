@@ -1,7 +1,6 @@
 [bootstrap.packages]
 # Arch only - base environment
 "pacman:paru" = { env = "base" }
-
 # Cross-env - base environment
 ouch = { env = "base" }
 nvim = { env = "base" }
