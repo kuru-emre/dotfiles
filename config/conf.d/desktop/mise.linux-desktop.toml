@@ -21,6 +21,7 @@ run = "mise setup-dms"
 
 "pacman:kitty" = "latest"
 "pacman:udisks2" = "latest"
+"pacman:i2c-tools" = "latest"
 "pacman:rclone" = "latest"
 "pacman:keepassxc" = "latest"
 "pacman:libreoffice" = "latest"
