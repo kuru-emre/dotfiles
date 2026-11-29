@@ -19,6 +19,7 @@ run = "mise setup-dms"
 "pacman:khal" = "latest"
 
 "pacman:kitty" = "latest"
+"pacman:udisks2" = "latest"
 "pacman:rclone" = "latest"
 "pacman:keepassxc" = "latest"
 "pacman:libreoffice" = "latest"
