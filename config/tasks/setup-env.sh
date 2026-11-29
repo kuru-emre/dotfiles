@@ -1,11 +1,8 @@
 #!/usr/bin/env bash
-
 #MISE extends = "ui"
 #MISE description = "Prompt for optional desktop environment and ensure paru on Arch"
 #MISE env = { LOCAL_RC = "{{ mise_config_dir }}/miserc.local.toml" }
 #MISE skip_if = "[ -s $LOCAL_RC ]"
-
-set -euo pipefail
 
 gum style --foreground 4 ":: No miserc.local.toml found."
 
