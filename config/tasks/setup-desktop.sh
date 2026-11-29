@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 
-#MISE description = "Initialize KeePassXC credentials and DMS desktop setup"
+#MISE description = "Initialize Systemd Creds credentials and DMS desktop setup"
 #MISE skip_if = "[ \"$(uname -s)\" != 'Linux' ]"
 
 set -euo pipefail
