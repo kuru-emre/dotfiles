@@ -1,6 +1,0 @@
-[tools]
-bun = "latest"
-node = "latest"
-flutter = "latest"
-python = "latest"
-java = "lts"
