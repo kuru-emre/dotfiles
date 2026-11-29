@@ -4,7 +4,8 @@
 "aur:netbird-bin" = { env = "base" }
 "aur:zsh-patina-bin" = { env = "base" }
 "aur:lig-bin" = { env = "base" }
-# Cross-env
+
+# Cross-env - base environment
 "ouch" = { env = "base" }
 "nvim" = { env = "base" }
 "starship" = { env = "base" }
