@@ -1,0 +1,10 @@
+[bootstrap.linux.firewall]
+backend = "nftables"
+default_incoming = "deny"
+default_outgoing = "allow"
+
+[[bootstrap.linux.firewall.rules]]
+name = "ssh"
+port = 22
+protocol = "tcp"
+interface = "wt0"
