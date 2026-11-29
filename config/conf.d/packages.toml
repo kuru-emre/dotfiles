@@ -27,6 +27,7 @@ zsh-patina = { env = "base", names = { aur = "zsh-patina-bin" } }
 lig = { env = "base", names = { aur = "lig-bin" } }
 
 # Graphical
+# Only Linux - desktop env
 niri = { os = "linux", env = "desktop" }
 greetd = { os = "linux", env = "desktop" }
 dux-shell = { os = "linux", env = "desktop" }
