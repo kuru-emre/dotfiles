@@ -40,6 +40,13 @@ libreoffice = { os = "linux", env = "desktop" }
 matugen = { os = "linux", env = "desktop" }
 cava = { os = "linux", env = "desktop" }
 khal = { os = "linux", env = "desktop" }
+ttf-noto-nerd = { os = "linux", env = "desktop" }
+cups-pk-helper = { os = "linux", env = "desktop" }
+xdg-desktop-portal-gtk = { os = "linux", env = "desktop" }
+adw-gtk-theme = { os = "linux", env = "desktop" }
+udisks2 = { os = "linux", env = "desktop" }
+i2c-tools = { os = "linux", env = "desktop" }
+oo7 = { os = "linux", env = "desktop" }
 # Packages with different published name
 dux-calendar = { os = "linux", env = "desktop", names = { aur = "dux-calendar-bin" } }
 dux-files = { os = "linux", env = "desktop", names = { aur = "dux-files-bin" } }
@@ -54,12 +61,6 @@ keepassxc = { env = "desktop" }
 rclone = { env = "desktop" }
 
 # Misc
-ttf-noto-nerd = { os = "linux", env = "desktop" }
-cups-pk-helper = { os = "linux", env = "desktop" }
-xdg-desktop-portal-gtk = { os = "linux", env = "desktop" }
-adw-gtk-theme = { os = "linux", env = "desktop" }
-udisks2 = { os = "linux", env = "desktop" }
-i2c-tools = { os = "linux", env = "desktop" }
-oo7 = { os = "linux", env = "desktop" }
+
 # Packages with different published name
 "aur:gaze-bin" = "latest"
