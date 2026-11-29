@@ -43,4 +43,10 @@ else
   gum style --foreground 3 "↷ Skipping dms-greeter install (/etc/greetd/niri already exists)"
 fi
 
-[ "$(fc-match -f '%{family} %{style}' monospace)" = "NotoSansM Nerd Font Regular" ] || fc-cache -fv
+if [[ "$(fc-match -f '%{family} %{style}' monospace)" != "NotoSansM Nerd Font Regular" ]]; then
+  gum spin --title "Updating font cache..." -- \
+    fc-cache -fv
+  gum style --foreground 2 "✓ Font cache updated"
+else
+  gum style --foreground 3 "↷ Skipping font cache (monospace already NotoSansM Nerd Font)"
+fi
