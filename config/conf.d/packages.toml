@@ -1,12 +1,8 @@
 [bootstrap.packages]
-# ==========================================
-# Arch Only
-# ==========================================
+# Arch only - base environment
 "pacman:paru" = { env = "base" }
 
-# ==========================================
-# CROSS-ENV Packages
-# ==========================================
+# Cross-env - base environment
 ouch = { env = "base" }
 nvim = { env = "base" }
 starship = { env = "base" }
@@ -26,9 +22,7 @@ git-delta = { env = "base" }
 openssh = { env = "base" }
 moor = { env = "base" }
 
-# ==========================================
-# Packages With Different Published Names
-# ==========================================
+# Packages with different published name
 netbird = { env = "base", names = { aur = "netbird-bin" } }
 zsh-patina = { env = "base", names = { aur = "zsh-patina-bin" } }
 lig = { env = "base", names = { aur = "lig-bin" } }
