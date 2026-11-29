@@ -1,6 +1,5 @@
 [dotfiles]
 "~/.config/atuin" = { mode = "track" }
-# Variants
 "~/.config/dankcal" = { mode = "track", variants = [{ os = "linux " }] }
 "~/.config/dfiles" = { mode = "track", variants = [{ os = "linux " }] }
 "~/.config/dms" = { mode = "track", variants = [{ os = "linux" }] }
