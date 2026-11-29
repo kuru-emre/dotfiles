@@ -42,6 +42,7 @@ cava = { os = "linux" }
 khal = { os = "linux" }
 
 # Misc
+ttf-noto-nerd = { os = "linux" }
 cups-pk-helper = { os = "linux" }
 xdg-desktop-portal-gtk = { os = "linux" }
 adw-gtk-theme = { os = "linux" }
@@ -54,7 +55,6 @@ kitty = { os = "linux" }
 brave = { os = "linux" }
 keepassxc = { os = "linux" }
 libreoffice = { os = "linux" }
-ttf-noto-nerd = { os = "linux" }
 
 "aur:visual-studio-code-bin" = "latest"
 "aur:dux-calendar-bin" = "latest"
