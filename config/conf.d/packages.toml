@@ -26,3 +26,35 @@ moor = { env = "base" }
 netbird = { env = "base", names = { aur = "netbird-bin" } }
 zsh-patina = { env = "base", names = { aur = "zsh-patina-bin" } }
 lig = { env = "base", names = { aur = "lig-bin" } }
+
+niri = "latest"
+greetd = "latest"
+oo7 = "latest"
+dux-shell = "latest"
+dux-gop = "latest"
+quickshell = "latest"
+kimageformats = "latest"
+qt6-imageformats = "latest"
+cups-pk-helper = "latest"
+xdg-desktop-portal-gtk = "latest"
+matugen = "latest"
+cava = "latest"
+khal = "latest"
+
+kitty = "latest"
+brave = "latest"
+udisks2 = "latest"
+i2c-tools = "latest"
+rclone = "latest"
+keepassxc = "latest"
+libreoffice = "latest"
+adw-gtk-theme = "latest"
+papirus-icon-theme = "latest"
+ttf-noto-nerd = "latest"
+
+"aur:visual-studio-code-bin" = "latest"
+"aur:dux-calendar-bin" = "latest"
+"aur:dux-files-bin" = "latest"
+"aur:dux-search-bin" = "latest"
+"aur:dux-greeter-bin" = "latest"
+"aur:gaze-bin" = "latest"
