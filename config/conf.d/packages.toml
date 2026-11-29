@@ -28,21 +28,21 @@ zsh-patina = { env = "base", names = { aur = "zsh-patina-bin" } }
 lig = { env = "base", names = { aur = "lig-bin" } }
 
 # Graphical
-niri = { os = "linux" }
-greetd = { os = "linux" }
-dux-shell = { os = "linux" }
-dux-gop = { os = "linux" }
-quickshell = { os = "linux" }
-kimageformats = { os = "linux" }
-qt6-imageformats = { os = "linux" }
-papirus-icon-theme = { os = "linux" }
-kitty = { os = "linux" }
-brave = { os = "linux" }
-keepassxc = { os = "linux" }
-libreoffice = { os = "linux" }
-matugen = { os = "linux" }
-cava = { os = "linux" }
-khal = { os = "linux" }
+niri = { os = "linux", env = "desktop" }
+greetd = { os = "linux", env = "desktop" }
+dux-shell = { os = "linux", env = "desktop" }
+dux-gop = { os = "linux", env = "desktop" }
+quickshell = { os = "linux", env = "desktop" }
+kimageformats = { os = "linux", env = "desktop" }
+qt6-imageformats = { os = "linux", env = "desktop" }
+papirus-icon-theme = { os = "linux", env = "desktop" }
+kitty = { os = "linux", env = "desktop" }
+brave = { os = "linux", env = "desktop" }
+keepassxc = { os = "linux", env = "desktop" }
+libreoffice = { os = "linux", env = "desktop" }
+matugen = { os = "linux", env = "desktop" }
+cava = { os = "linux", env = "desktop" }
+khal = { os = "linux", env = "desktop" }
 
 # Misc
 ttf-noto-nerd = { os = "linux" }
