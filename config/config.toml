@@ -10,6 +10,9 @@ builtin = "history-watch"
 [bootstrap.hooks.pre-packages]
 run = "mise select-env"
 
+[bootstrap.user]
+login_shell = "zsh"
+
 [task_config]
 includes = ["{{ mise_config_dir }}/scripts/common", "{{ mise_config_dir }}/scripts/{{ os() }}"]
 
