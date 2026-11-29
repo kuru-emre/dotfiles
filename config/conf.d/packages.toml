@@ -27,6 +27,8 @@ netbird = { env = "base", names = { aur = "netbird-bin" } }
 zsh-patina = { env = "base", names = { aur = "zsh-patina-bin" } }
 lig = { env = "base", names = { aur = "lig-bin" } }
 
+# Graphical
+
 niri = { os = "linux" }
 greetd = { os = "linux" }
 oo7 = { os = "linux" }
