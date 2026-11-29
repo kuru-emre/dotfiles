@@ -16,6 +16,9 @@ login_shell = "zsh"
 [bootstrap.hooks.pre-dotfiles]
 run = "mise decrypt-age"
 
+[task_templates.ui]
+env = { YELLOW = '\033[0;33m', GREEN = '\033[0;32m', BLUE = '\033[0;34m', DIM = '\033[2m', RESET = '\033[0m' }
+
 [settings]
 trusted_config_paths = ["~/.config", "{{ vars.REPOS_DIR }}"]
 history = { sync_interval = "1h", fetch_interval = "6h", watch = { debounce = "10m", reconcile = "30m" }, allow_secret_values = ["oo7-portal"] }
