@@ -1,6 +1,10 @@
 [bootstrap.packages]
 # Arch only
 "pacman:paru" = "latest"
+"aur:netbird-bin" = "latest"
+"aur:zsh-patina-bin" = "latest"
+"aur:lig-bin" = "latest"
+
 "ouch" = "latest"
 "pacman:nvim" = "latest"
 "pacman:starship" = "latest"
@@ -19,6 +23,3 @@
 "pacman:git-delta" = "latest"
 "pacman:openssh" = "latest"
 "pacman:moor" = "latest"
-"aur:netbird-bin" = "latest"
-"aur:zsh-patina-bin" = "latest"
-"aur:lig-bin" = "latest"
