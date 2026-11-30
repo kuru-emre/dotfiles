@@ -701,5 +701,10 @@
   "frameMode": "connected",
   "frameBarSize": 40,
   "frameBarInsetPadding": -1,
-  "blurStrength": 0
+  "blurStrength": 0,
+  "screenPreferences": {
+    "wallpaper": [
+      "all"
+    ]
+  }
 }
