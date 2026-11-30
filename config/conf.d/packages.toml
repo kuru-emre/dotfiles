@@ -47,6 +47,7 @@ khal = { os = "linux", env = "desktop" }
 ttf-noto-nerd = { os = "linux", env = "desktop" }
 cups-pk-helper = { os = "linux", env = "desktop" }
 xdg-desktop-portal-gtk = { os = "linux", env = "desktop" }
+xdg-desktop-portal-wlr = { os = "linux", env = "desktop" }
 adw-gtk-theme = { os = "linux", env = "desktop" }
 udisks2 = { os = "linux", env = "desktop" }
 i2c-tools = { os = "linux", env = "desktop" }
