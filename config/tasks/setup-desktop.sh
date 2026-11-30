@@ -15,15 +15,6 @@ else
   gum style --foreground 3 "↷ Skipping keepassxc-pw (already exists)"
 fi
 
-if [[ ! -s "$CRED_DIR/oo7.keyring-encryption-password" ]]; then
-  gum style --foreground 4 ":: Encrypting oo7.keyring-encryption-password..."
-  systemd-ask-password -n "oo7 keyring encryption password:" | \
-    systemd-creds --user --name=oo7.keyring-encryption-password encrypt - "$CRED_DIR/oo7.keyring-encryption-password"
-  gum style --foreground 2 "✓ oo7.keyring-encryption-password created"
-else
-  gum style --foreground 3 "↷ Skipping oo7.keyring-encryption-password (already exists)"
-fi
-
 if [[ ! -d ~/.config/dms ]]; then
   gum spin --title "Running DMS headless setup..." -- \
     dms setup headless --compositor niri --terminal kitty --skip-existing
