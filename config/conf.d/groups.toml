@@ -1,6 +1,9 @@
 [bootstrap.groups.i2c]
 system = true
 
+[bootstrap.groups.input]
+system = true
+
 [bootstrap.users.kurue]
 group = "kurue"
 groups = ["i2c", "input"]
