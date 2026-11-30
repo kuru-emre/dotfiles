@@ -677,7 +677,7 @@
   "controlCenterColumns": 5,
   "launcherPluginVisibility": {
     "dms_vpn": {
-      "allowWithoutTrigger": false
+      "allowWithoutTrigger": true
     }
   },
   "dankLauncherV2ShowFooter": false,
