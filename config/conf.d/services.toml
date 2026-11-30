@@ -23,11 +23,6 @@ scope = "user"
 enabled = true
 state = "unchanged"
 
-[bootstrap.services.oo7-daemon]
-scope = "user"
-enabled = true
-state = "running"
-
 [bootstrap.services.keepassxc]
 scope = "user"
 enabled = true
