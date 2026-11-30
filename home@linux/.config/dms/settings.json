@@ -109,19 +109,21 @@
         {
           "id": "systemTray",
           "enabled": true,
-          "trayUseInlineExpansion": true
+          "trayUseInlineExpansion": false
         },
         {
           "id": "controlCenterButton",
           "enabled": true,
           "showMicIcon": false,
           "showMicPercent": false,
-          "showAudioPercent": true,
+          "showAudioPercent": false,
           "showPrinterIcon": true,
           "showIdleInhibitorIcon": true,
           "showDoNotDisturbIcon": true,
           "showBrightnessIcon": false,
-          "showBrightnessPercent": false
+          "showBrightnessPercent": false,
+          "showNetworkIcon": true,
+          "showAudioIcon": false
         },
         {
           "id": "powerMenuButton",
