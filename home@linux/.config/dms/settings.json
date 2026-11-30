@@ -658,15 +658,6 @@
       "row": 3
     },
     {
-      "id": "runningApps",
-      "enabled": true,
-      "w": 1,
-      "h": 1,
-      "small": true,
-      "col": 3,
-      "row": 0
-    },
-    {
       "id": "edit",
       "enabled": true,
       "w": 1,
@@ -674,6 +665,13 @@
       "small": true,
       "col": 4,
       "row": 0
+    },
+    {
+      "id": "settings",
+      "enabled": true,
+      "w": 1,
+      "h": 1,
+      "small": true
     }
   ],
   "controlCenterColumns": 5,
