@@ -1,10 +1,10 @@
 [bootstrap.directories."~/Gdrive"]
 state = "present"
 
-[bootstrap.files."/etc/iwd/main.conf"]
+[bootstrap.files."/etc/NetworkManager/conf.d/wifi_backend.conf"]
 content = """
-[General]
-EnableNetworkConfiguration=true
+[device]
+wifi.backend=iwd
 """
 state = "present"
 os = "linux"
