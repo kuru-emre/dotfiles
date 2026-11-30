@@ -21,7 +21,7 @@ tools = { gum = "latest" }
 
 [settings]
 trusted_config_paths = ["~/.config", "{{ vars.REPOS_DIR }}"]
-history = { sync_interval = "1h", fetch_interval = "6h", watch = { debounce = "10m", reconcile = "30m" }, allow_secret_values = ["oo7-portal"] }
+history = { sync_interval = "2h", fetch_interval = "6h", watch = { debounce = "30m", reconcile = "1h" }, allow_secret_values = ["oo7-portal"] }
 cache_prune_age = "14d"
 write_targets = { dotfiles = "{{mise_config_dir}}/conf.d/dotfiles.toml", packages = "{{mise_config_dir}}/conf.d/packages.toml", tools = "{{mise_config_dir}}/conf.d/tools.toml" }
 color_theme = "auto"
