@@ -177,6 +177,9 @@
       "variants": [],
       "exclude": [
         "mise"
+      ],
+      "include": [
+        "kitty"
       ]
     },
     {

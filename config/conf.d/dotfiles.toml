@@ -17,7 +17,7 @@
 "~/.config/xdg-desktop-portal" = { mode = "track", variants = [{ os = "linux" }] }
 "~/.config/zsh" = { mode = "track", exclude = ["*.zwc"] }
 "~/.config/zsh-patina" = { mode = "track" }
-"~/.local/bin" = { mode = "track", exclude = ["mise"] }
+"~/.local/bin" = { mode = "track", include = ["kitty"] }
 "~/.local/share/wallpapers" = { mode = "track", variants = [{ os = "linux" }] }
 "~/.ssh" = { mode = "track", exclude = ["agent", "known_hosts"] }
 "~/.zshenv" = { source = "~/.config/zsh/.zshenv", mode = "symlink" }
