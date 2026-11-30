@@ -706,5 +706,7 @@
     "wallpaper": [
       "all"
     ]
-  }
+  },
+  "lockPamExternallyManaged": true,
+  "greeterPamExternallyManaged": true
 }
