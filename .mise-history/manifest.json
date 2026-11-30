@@ -113,7 +113,7 @@
       "variants": [
         {
           "os": [
-            "linux "
+            "linux"
           ],
           "profile": null,
           "default": false
@@ -148,7 +148,7 @@
       "variants": [
         {
           "os": [
-            "linux "
+            "linux"
           ],
           "profile": null,
           "default": false
@@ -186,7 +186,7 @@
       "variants": [
         {
           "os": [
-            "linux "
+            "linux"
           ],
           "profile": null,
           "default": false

@@ -10,14 +10,14 @@
 "~/.config/kitty" = { mode = "track", include = ["kitty.conf"] }
 "~/.config/lig" = { mode = "track" }
 "~/.config/mise" = { mode = "track" }
-"~/.config/niri" = { mode = "track", exclude = ["dms"], variants = [{ os = "linux " }] }
+"~/.config/niri" = { mode = "track", exclude = ["dms"], variants = [{ os = "linux" }] }
 "~/.config/nvim" = { mode = "track" }
 "~/.config/rclone" = { mode = "track", encrypt = true }
 "~/.config/starship" = { mode = "track" }
-"~/.config/xdg-desktop-portal" = { mode = "track", variants = [{ os = "linux " }] }
+"~/.config/xdg-desktop-portal" = { mode = "track", variants = [{ os = "linux" }] }
 "~/.config/zsh" = { mode = "track", exclude = ["*.zwc"] }
 "~/.config/zsh-patina" = { mode = "track" }
 "~/.local/bin" = { mode = "track", exclude = ["mise"] }
-"~/.local/share/wallpapers" = { mode = "track", variants = [{ os = "linux " }] }
+"~/.local/share/wallpapers" = { mode = "track", variants = [{ os = "linux" }] }
 "~/.ssh" = { mode = "track", exclude = ["agent", "known_hosts"] }
 "~/.zshenv" = { source = "~/.config/zsh/.zshenv", mode = "symlink" }
