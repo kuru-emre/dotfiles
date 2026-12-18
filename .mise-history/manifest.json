@@ -140,6 +140,20 @@
       "variants": []
     },
     {
+      "path": "home/.config/user-dirs.dirs",
+      "autosave": true,
+      "encrypt": false,
+      "variants": [
+        {
+          "os": [
+            "linux"
+          ],
+          "profile": null,
+          "default": false
+        }
+      ]
+    },
+    {
       "path": "home/.config/xdg-desktop-portal",
       "autosave": true,
       "encrypt": false,
@@ -213,6 +227,7 @@
     "home/.local/share": 488,
     "home/.ssh": 448,
     "home@linux/.config/dms/clsettings.json": 428,
-    "home@linux/.config/dms/settings.json": 428
+    "home@linux/.config/dms/settings.json": 428,
+    "home@linux/.config/user-dirs.dirs": 384
   }
 }

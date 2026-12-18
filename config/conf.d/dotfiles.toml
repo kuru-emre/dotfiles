@@ -15,6 +15,7 @@
 "~/.ssh" = { mode = "track", exclude = ["agent", "known_hosts"] }
 "~/.zshenv" = { source = "~/.config/zsh/.zshenv", mode = "symlink" }
 # Linux only
+"~/.config/user-dirs.dirs" = { mode = "track", variants = [{ os = "linux" }] }
 "~/.config/dankcal" = { mode = "track", variants = [{ os = "linux" }] }
 "~/.config/dfiles" = { mode = "track", variants = [{ os = "linux" }] }
 "~/.config/fontconfig" = { mode = "track", variants = [{ os = "linux" }] }
