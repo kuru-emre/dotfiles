@@ -1,7 +1,7 @@
 {
     "actionBarAdvanced": true,
     "actionBarSimple": false,
-    "autoSave": false,
+    "autoSave": true,
     "blurEnabled": false,
     "cardSurfaceColor": "default",
     "cardSurfaceCustomColor": "",
@@ -38,7 +38,7 @@
     "insertSpaces": false,
     "interfaceStyle": "expressive",
     "language": "",
-    "markdownPreviewMode": "off",
+    "markdownPreviewMode": "split",
     "markdownSplitRatio": 0.5,
     "markdownStackRatio": 0.5,
     "motionDuration": 2,
@@ -58,7 +58,7 @@
     "switchStateIcons": false,
     "syntaxColors": {
     },
-    "tabWidth": 4,
+    "tabWidth": 2,
     "textRenderQuality": 0,
     "textRenderType": 0,
     "themeMode": "auto",

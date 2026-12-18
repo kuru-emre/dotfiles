@@ -1153,5 +1153,6 @@
   "matugenChromiumPolicy": false,
   "generateThemeAtStartup": false,
   "screenCornersEnabled": true,
-  "screenCornersOverFullscreen": false
+  "screenCornersOverFullscreen": false,
+  "notepadFontFamily": "Monospace"
 }
