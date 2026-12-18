@@ -1,0 +1,30 @@
+# System Services
+[bootstrap.services."netbird@main"]
+scope = "system"
+enabled = true
+
+[bootstrap.services.greetd]
+scope = "system"
+enabled = true
+state = "unchanged"
+
+# User services
+[bootstrap.services.ssh-agent]
+scope = "user"
+enabled = true
+
+[bootstrap.services.zsh-patina]
+scope = "user"
+enabled = true
+command = "zsh-patina start --no-daemon"
+
+[bootstrap.services.dms]
+scope = "user"
+enabled = true
+state = "unchanged"
+
+[bootstrap.services.rclone]
+scope = "user"
+enabled = true
+command = 'rclone mount gdrive: "%h/Gdrive" --vfs-cache-mode full'
+restart = "on-failure"

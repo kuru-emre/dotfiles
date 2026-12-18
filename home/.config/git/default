@@ -1,0 +1,7 @@
+[user]
+  name = Emre Kuru
+  email = kuru.emre@hotmail.com
+	signingkey = ~/ssh/github.pub
+
+[url "git@github.com:"]
+	insteadOf = https://github.com/

@@ -1,0 +1,86 @@
+{
+  "version": 4,
+  "theme": "builtin://flat",
+  "self_update": false,
+  "check_for_updates": false,
+  "open_last_workspace": true,
+  "chrome": {
+    "file_explorer_border": false,
+    "status_bar_separator": "·",
+    "folder_collapsed": "›", "folder_expanded": "⌄",
+    "nerd_font": {
+      "status_bar_cap_left": "\ue0b6", "status_bar_section_left": "\ue0b4",
+      "status_bar_section_right": "\ue0b6", "status_bar_cap_right": "\ue0b4",
+      "tab_cap_left": "\ue0b6", "tab_cap_right": "\ue0b4",
+      "tab_close": "\udb80\udd56",
+      "folder_collapsed": "\uf460 \ue5ff", "folder_expanded": "\uf47c \ue5fe"
+    }
+  },
+  "plugins": {
+    "git_explorer": {
+      "settings": {
+        "color_names": true
+      }
+    },
+    "dashboard": {
+      "settings": {
+        "auto_open": false
+      }
+    },
+    "welcome_screen": {
+      "settings": {
+        "show_on_startup": false
+      }
+    }
+  },
+  "editor": {
+    "formatOnSave": true,
+    "autoSave": false,
+    "completion_popup_auto_show": true,
+    "auto_hide_tab_bar": true,
+    "animations": false,
+    "diagnostics_inline_text": false,
+    "cursor_jump_animation": false,
+    "indentation_guide": "active",
+    "nerd_font_icons": true,
+    "show_prompt_line": false,
+    "page_width": 120,
+    "rainbow_indentation": true,
+    "screensaver_enabled": true,
+    "set_window_title": false,
+    "show_menu_bar": false,
+    "show_vertical_scrollbar": false,
+    "use_terminal_bg": true,
+    "tab_size": 2,
+    "status_bar": {
+      "left": ["{remote}", "{terminal_restart}", "{cursor}", "{diagnostics}", "{cursor_count}", "{search_nav}", "{messages}", "{git_statusbar:branch}"]
+    },
+    "ensure_final_newline_on_save": true,
+    "trim_trailing_whitespace_on_save": true,
+    "smooth_scroll": false
+  },
+  "search": {
+    "exclude": [
+      "node_modules/**",
+      "dist/**",
+      "build/**",
+      ".next/**"
+    ]
+  },
+  "lsp": {
+    "typescript": {
+      "command": "tsrs",
+      "args": ["--lsp", "-stdio"],
+      "autoStart": true
+    }
+  },
+  "file_explorer": {
+    "side": "right",
+    "tree_indicator_collapsed": "",
+    "tree_indicator_expanded": "",
+    "width": "25%",
+    "show_hidden": false,
+    "show_gitignored": true
+  },
+  "active_keybinding_map": "default"
+}

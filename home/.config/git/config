@@ -1,0 +1,52 @@
+[core]
+  editor = nvim
+	pager = delta
+
+[init]
+  defaultBranch = main
+
+[fetch]
+  prune = true
+  prunetags = true
+
+[push]
+  autoSetupRemote = true
+
+[includeIf "hasconfig:remote.*.url:**github.com**"]
+  path = ~/.config/git/default
+
+[includeIf "hasconfig:remote.*.url:http://gitlab.7gen.net/nexmind3/**"]
+  path = ~/.config/git/gitlab-nexmind
+
+[filter "lfs"]
+  clean = git-lfs clean -- %f
+  smudge = git-lfs smudge -- %f
+  process = git-lfs filter-process
+  required = true
+
+[interactive]
+	diffFilter = delta --color-only
+
+[delta]
+	navigate = true
+    dark = true
+	side-by-side = true
+
+[merge]
+	conflictstyle = zdiff3
+
+[gpg]
+	format = ssh
+
+[tag]
+  gpgsign = true
+
+[commit]
+	gpgsign = true
+
+[gpg "ssh"]
+	allowedSignersFile = ~/.ssh/allowed_signers
+[user]
+	email = kuru.emre@hotmail.com
+	name = Emre Kuru
+	signingKey = /home/kurue/.ssh/github.pub

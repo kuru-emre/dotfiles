@@ -1,0 +1,18 @@
+[bootstrap.directories."~/Gdrive"]
+state = "present"
+
+[bootstrap.files."/etc/NetworkManager/conf.d/wifi_backend.conf"]
+content = """
+[device]
+wifi.backend=iwd
+"""
+state = "present"
+os = "linux"
+
+[bootstrap.files."/etc/bluetooth/main.conf"]
+id = "bluetooth-policy"
+block = """
+[Policy]
+AutoEnable=false
+"""
+os = "linux"

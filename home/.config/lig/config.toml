@@ -1,0 +1,15 @@
+[ui]
+theme = "terminal"
+border = "rounded" 
+icons = "nerd"
+height = 12
+
+[keys]
+accept = ["tab"]
+prev = ["up"]
+next = ["down"]
+
+[behavior]
+wrap_around = true
+history = false
+show_hidden_files = true
