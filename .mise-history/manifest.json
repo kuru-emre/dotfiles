@@ -83,12 +83,6 @@
       ]
     },
     {
-      "path": "home/.config/gh",
-      "autosave": true,
-      "encrypt": false,
-      "variants": []
-    },
-    {
       "path": "home/.config/git",
       "autosave": true,
       "encrypt": false,
@@ -215,9 +209,6 @@
   ],
   "permissions": {
     "home/.config/atuin/config.toml": 384,
-    "home/.config/gh": 489,
-    "home/.config/gh/config.yml": 384,
-    "home/.config/gh/hosts.yml": 384,
     "home/.config/rclone/rclone.conf": 384,
     "home/.local/share": 488,
     "home/.ssh": 448,

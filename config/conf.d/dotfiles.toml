@@ -1,7 +1,6 @@
 [dotfiles]
 # Cross-env
 "~/.config/atuin" = { mode = "track" }
-"~/.config/gh" = { mode = "track" }
 "~/.config/git" = { mode = "track" }
 "~/.config/kitty" = { mode = "track", include = ["kitty.conf"] }
 "~/.config/lig" = { mode = "track" }
