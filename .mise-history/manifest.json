@@ -165,7 +165,8 @@
       "encrypt": false,
       "variants": [],
       "exclude": [
-        "*.zwc"
+        "*.zwc",
+        "*dump*"
       ]
     },
     {
