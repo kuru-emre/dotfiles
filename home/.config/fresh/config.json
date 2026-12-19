@@ -57,7 +57,8 @@
     },
     "ensure_final_newline_on_save": true,
     "trim_trailing_whitespace_on_save": true,
-    "smooth_scroll": false
+    "smooth_scroll": false,
+    "rulers": [120]
   },
   "search": {
     "exclude": [
