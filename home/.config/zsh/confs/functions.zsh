@@ -21,13 +21,14 @@ _down_or_atuin() {
 
 fresh() {
   if [[ -n "$KITTY_WINDOW_ID" ]]; then
-    kitten @ set-spacing padding-top=6 padding-bottom=6 padding-left=0 padding-right=0
+    kitten @ set-spacing padding=0
     command fresh "$@"
     kitten @ set-spacing padding=default
   else
     command fresh "$@"
   fi
 }
+
 
 zle -N _down_or_atuin
 
