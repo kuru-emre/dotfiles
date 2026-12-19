@@ -1023,7 +1023,7 @@
   },
   "dankLauncherV2ShowFooter": false,
   "spotlightSectionViewModes": {
-    "apps": "icons"
+    "apps": "list"
   },
   "updaterIntervalSeconds": 0,
   "updaterAllowAUR": false,
@@ -1084,6 +1084,7 @@
       "spacing": 8,
       "itemSpacing": 8,
       "margin": 8,
+      "notch": false,
       "bottomGap": 0,
       "transparency": 1,
       "followInterfaceStyle": true,
