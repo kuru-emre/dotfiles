@@ -1160,5 +1160,6 @@
   "generateThemeAtStartup": false,
   "screenCornersEnabled": true,
   "screenCornersOverFullscreen": false,
-  "notepadFontFamily": "Monospace"
+  "notepadFontFamily": "Monospace",
+  "acPostLockMonitorTimeout": 30
 }
