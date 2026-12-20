@@ -227,20 +227,6 @@
           "default": false
         }
       ]
-    },
-    {
-      "path": "home/.ssh",
-      "autosave": true,
-      "encrypt": false,
-      "variants": [],
-      "exclude": [
-        "config",
-        "allowed_signers"
-      ],
-      "include": [
-        "config",
-        "allowed_signers"
-      ]
     }
   ],
   "exclude": [],
