@@ -1171,5 +1171,11 @@
   "interfaceStyle": "expressive",
   "screenCornerRadius": 23,
   "darkSurfaceStyle": "standard",
-  "compositorAnimationOverrides": {}
+  "compositorAnimationOverrides": {},
+  "acPostLockMonitorTimeout": 15,
+  "lockBeforeSuspend": true,
+  "batteryLockTimeout": 300,
+  "batteryMonitorTimeout": 120,
+  "batteryPostLockMonitorTimeout": 15,
+  "batterySuspendTimeout": 1800
 }
