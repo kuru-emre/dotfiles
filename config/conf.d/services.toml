@@ -22,9 +22,3 @@ command = "zsh-patina start --no-daemon"
 scope = "user"
 enabled = true
 state = "unchanged"
-
-[bootstrap.services.rclone]
-scope = "user"
-enabled = true
-command = 'rclone mount gdrive: "%h/Gdrive" --vfs-cache-mode full'
-restart = "on-failure"
