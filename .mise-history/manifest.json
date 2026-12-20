@@ -60,6 +60,20 @@
       ]
     },
     {
+      "path": "home/.config/dsearch",
+      "autosave": true,
+      "encrypt": false,
+      "variants": [
+        {
+          "os": [
+            "linux"
+          ],
+          "profile": null,
+          "default": false
+        }
+      ]
+    },
+    {
       "path": "home/.config/dux",
       "autosave": true,
       "encrypt": false,
