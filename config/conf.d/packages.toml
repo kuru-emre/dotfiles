@@ -29,6 +29,7 @@ age = "latest"
 netbird = { names = { aur = "netbird-bin" } }
 zsh-patina = { names = { aur = "zsh-patina-bin" } }
 lig = { names = { aur = "lig-bin" } }
+fresh-editor = { os = "linux", names = { aur = "fresh-editor-bin" } }
 
 # Graphical
 # Only Linux - desktop env
@@ -56,10 +57,8 @@ dux-files = { os = "linux", env = "desktop", names = { aur = "dux-files-bin" } }
 dux-search = { os = "linux", env = "desktop", names = { aur = "dux-search-bin" } }
 dux-greeter = { os = "linux", env = "desktop", names = { aur = "dux-greeter-bin" } }
 dux-edit = { os = "linux", env = "desktop", names = { aur = "dux-edit-bin" } }
-fresh-editor = { os = "linux", env = "desktop", names = { aur = "fresh-editor-bin" } }
 keyguard = { os = "linux", env = "desktop", names = { aur = "keyguard-bin" } }
 # Cross-env - desktop env
 code = { env = "desktop", names = { aur = "visual-studio-code-bin" } }
 kitty = { env = "desktop" }
 brave = { env = "desktop" }
-rclone = { env = "desktop" }
