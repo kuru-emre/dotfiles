@@ -37,7 +37,6 @@ greetd = { os = "linux", env = "desktop" }
 dux-shell = { os = "linux", env = "desktop" }
 dux-icons = { os = "linux", env = "desktop" }
 dux-gop = { os = "linux", env = "desktop" }
-quickshell = { os = "linux", env = "desktop" }
 kimageformats = { os = "linux", env = "desktop" }
 qt6-imageformats = { os = "linux", env = "desktop" }
 libreoffice = { os = "linux", env = "desktop" }
