@@ -295,8 +295,8 @@
         "sectionId": "center",
         "index": 2
       },
-      "islandSpringStiffness": 600,
-      "islandSpringDamping": 49,
+      "islandSpringStiffness": 560,
+      "islandSpringDamping": 37,
       "islandSpringMass": 1,
       "islandPillShape": false,
       "islandActivityColors": false,
@@ -490,7 +490,7 @@
   "blurBorderEnabled": false,
   "blurEnabled": false,
   "blurBorderSeeded": true,
-  "enableRippleEffects": true,
+  "enableRippleEffects": false,
   "motionEffect": 0,
   "connectedFrameBarStyleBackups": {},
   "frameEnabled": false,
@@ -1147,7 +1147,7 @@
   "matugenSurfaceTint": "default",
   "settingsWindowLayout": "hidden",
   "floatingWindowTitleBars": false,
-  "compositorAnimationPreset": "dms",
+  "compositorAnimationPreset": "stock",
   "springBounce": 1,
   "compositorAnimationSlowdown": 1,
   "iconShape": "circle",
@@ -1169,5 +1169,7 @@
   "barInsetPaddingSyncAll": true,
   "widgetIconColor": "default",
   "interfaceStyle": "expressive",
-  "screenCornerRadius": 23
+  "screenCornerRadius": 23,
+  "darkSurfaceStyle": "standard",
+  "compositorAnimationOverrides": {}
 }
