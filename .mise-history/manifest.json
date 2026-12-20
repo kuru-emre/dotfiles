@@ -142,12 +142,6 @@
       "variants": []
     },
     {
-      "path": "home/.config/rclone",
-      "autosave": true,
-      "encrypt": true,
-      "variants": []
-    },
-    {
       "path": "home/.config/starship",
       "autosave": true,
       "encrypt": false,
@@ -232,12 +226,9 @@
     }
   ],
   "exclude": [],
-  "recipients": [
-    "age19udr0n8rg5uy54lxfx4twlhvcpq9aj8nn2qmrmv6j6z8lpcxgveq80unsc"
-  ],
+  "recipients": [],
   "permissions": {
     "home/.config/atuin/config.toml": 384,
-    "home/.config/rclone/rclone.conf": 384,
     "home/.local/share": 488,
     "home/.ssh": 448,
     "home@linux/.config/dms/clsettings.json": 428,
