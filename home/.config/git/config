@@ -13,10 +13,7 @@
   autoSetupRemote = true
 
 [includeIf "hasconfig:remote.*.url:**github.com**"]
-  path = ~/.config/git/github
-
-[includeIf "hasconfig:remote.*.url:http://gitlab.7gen.net/nexmind3/**"]
-  path = ~/.config/git/gitlab-nexmind
+  path = ~/.config/git/default
 
 [filter "lfs"]
   clean = git-lfs clean -- %f
