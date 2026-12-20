@@ -235,7 +235,7 @@
       "variants": [],
       "exclude": [
         "config",
-        "known_hosts"
+        "allowed_signers"
       ]
     }
   ],
@@ -247,6 +247,7 @@
     "home/.ssh": 448,
     "home/.ssh/keyguard": 448,
     "home/.ssh/keyguard/d74a75a19db6b129b02914d3ce9460d08d3079b99d27f6015d81a019ac4736e8.pub": 384,
+    "home/.ssh/known_hosts": 384,
     "home@linux/.config/dms/clsettings.json": 428,
     "home@linux/.config/user-dirs.dirs": 384
   }
