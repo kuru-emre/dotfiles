@@ -9,8 +9,8 @@ export XDG_BIN_HOME="${XDG_BIN_HOME:-$HOME/.local/bin}"
 export ZDOTDIR="$XDG_CONFIG_HOME/zsh"
 
 # 3. Core System Defaults
-export EDITOR="nvim"
-export VISUAL="$EDITOR"
+export EDITOR="fresh"
+export VISUAL="code"
 export PAGER="moor"
 
 # Load tool-specific environment variables

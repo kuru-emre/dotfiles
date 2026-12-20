@@ -29,7 +29,6 @@ fresh() {
   fi
 }
 
-
 zle -N _down_or_atuin
 
 # Bind Down arrow (both normal and application cursor modes)

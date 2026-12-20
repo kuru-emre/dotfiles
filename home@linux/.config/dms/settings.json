@@ -1161,5 +1161,7 @@
   "screenCornersEnabled": true,
   "screenCornersOverFullscreen": false,
   "notepadFontFamily": "Monospace",
-  "acPostLockMonitorTimeout": 30
+  "acPostLockMonitorTimeout": 30,
+  "dankLauncherV2IncludeFilesInAll": false,
+  "dankLauncherV2IncludeFoldersInAll": false
 }
