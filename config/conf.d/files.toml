@@ -1,6 +1,3 @@
-[bootstrap.directories."~/Gdrive"]
-state = "present"
-
 [bootstrap.files."/etc/NetworkManager/conf.d/wifi_backend.conf"]
 content = """
 [device]
