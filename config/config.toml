@@ -13,9 +13,6 @@ login_shell = "zsh"
 [bootstrap.repos]
 "{{ vars.REPOS_DIR }}/portfolio" = { url = "git@github.com:kuru-emre/portfolio" }
 
-[bootstrap.hooks.pre-dotfiles]
-run = "mise decrypt-age"
-
 [task_templates.ui]
 tools = { gum = "latest" }
 
