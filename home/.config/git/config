@@ -29,7 +29,7 @@
 
 [delta]
 	navigate = true
-    dark = true
+  dark = true
 	side-by-side = true
 
 [merge]
@@ -46,7 +46,3 @@
 
 [gpg "ssh"]
 	allowedSignersFile = ~/.ssh/allowed_signers
-[user]
-	email = kuru.emre@hotmail.com
-	name = Emre Kuru
-	signingKey = /home/kurue/.ssh/github.pub
