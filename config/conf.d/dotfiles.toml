@@ -11,7 +11,7 @@
 "~/.config/zsh" = { mode = "track", exclude = ["*.zwc", "*dump*"] }
 "~/.config/zsh-patina" = { mode = "track" }
 "~/.local/bin" = { mode = "track", include = ["kitty"] }
-"~/.ssh" = { mode = "track", inlcude = ["config", "allowed_signers"] }
+"~/.ssh" = { mode = "track", include = ["config", "allowed_signers"] }
 "~/.zshenv" = { source = "~/.config/zsh/.zshenv", mode = "symlink" }
 # Linux only
 "~/.config/user-dirs.dirs" = { mode = "track", variants = [{ os = "linux" }] }
