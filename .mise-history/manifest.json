@@ -234,7 +234,7 @@
       "encrypt": false,
       "variants": [],
       "exclude": [
-        "agent",
+        "config",
         "known_hosts"
       ]
     }
@@ -246,7 +246,6 @@
     "home/.local/share": 488,
     "home/.ssh": 448,
     "home/.ssh/keyguard": 448,
-    "home/.ssh/keyguard/config": 384,
     "home/.ssh/keyguard/d74a75a19db6b129b02914d3ce9460d08d3079b99d27f6015d81a019ac4736e8.pub": 384,
     "home@linux/.config/dms/clsettings.json": 428,
     "home@linux/.config/user-dirs.dirs": 384
