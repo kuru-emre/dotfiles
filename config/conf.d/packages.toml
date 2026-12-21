@@ -30,7 +30,6 @@ ufw = "latest"
 netbird = { names = { aur = "netbird-bin" } }
 zsh-patina = { names = { aur = "zsh-patina-bin" } }
 lig = { names = { aur = "lig-bin" } }
-fresh-editor = { names = { aur = "fresh-editor-bin" } }
 
 # Graphical
 # Only Linux - desktop env
