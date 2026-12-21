@@ -82,12 +82,7 @@
           "clockNotificationBadge": true
         }
       ],
-      "rightWidgets": [
-        {
-          "id": "notepadButton",
-          "enabled": true
-        }
-      ],
+      "rightWidgets": [],
       "spacing": 4,
       "innerPadding": 2,
       "barInsetPadding": -1,
