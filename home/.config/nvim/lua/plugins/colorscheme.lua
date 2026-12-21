@@ -1,11 +1,12 @@
 return {
-  {
-    "folke/tokyonight.nvim",
-    opts = {
-      -- Choose your variant: "storm", "moon" (LazyVim default), "night", or "day"
-      style = "night",
+  -- add gruvbox
+  { "folke/tokyonight.nvim" },
 
-      -- Make sidebars (like Neo-tree/Snacks explorer) and floating windows transparent too
+  -- Configure LazyVim to load gruvbox
+  {
+    "LazyVim/LazyVim",
+    opts = {
+      colorscheme = "tokyonight",
     },
-  },
+  }
 }
