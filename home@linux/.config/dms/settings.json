@@ -1173,17 +1173,18 @@
   "batteryMonitorTimeout": 120,
   "batteryPostLockMonitorTimeout": 15,
   "batterySuspendTimeout": 1800,
-  "matugenTemplateNeovim": true,
+  "matugenTemplateNeovim": false,
   "matugenTemplateEquicord": false,
   "matugenTemplateBetterDiscord": false,
   "matugenTemplateNeovimSettings": {
     "dark": {
-      "baseTheme": "vscode_dark",
-      "harmony": 0.5
+      "baseTheme": "everforest",
+      "harmony": 0.25
     },
     "light": {
       "baseTheme": "vscode_light",
       "harmony": 0.5
     }
-  }
+  },
+  "matugenTemplateNeovimSetBackground": true
 }

@@ -55,15 +55,14 @@
     "matugenTemplateGhostty": false,
     "matugenTemplateFoot": false,
     "matugenTemplateAlacritty": false,
-    "matugenTemplateNeovim": true,
     "matugenTemplateWezterm": false,
     "matugenTemplateVscode": false,
     "matugenTemplateEmacs": false,
     "matugenTemplateZed": false,
     "matugenTemplateNeovimSettings": {
       "dark": {
-        "baseTheme": "vscode_dark",
-        "harmony": 0.5
+        "baseTheme": "everforest",
+        "harmony": 0.25
       },
       "light": {
         "baseTheme": "vscode_light",
@@ -1107,9 +1106,6 @@
   "created": 1797601843012,
   "pluginSettings": {
     "dankNotepadModule": {
-      "enabled": true
-    },
-    "dankPomodoroTimer": {
       "enabled": true
     }
   }
