@@ -49,14 +49,27 @@
     "matugenTemplateZenBrowser": false,
     "matugenTemplateVesktop": false,
     "matugenTemplateVencord": false,
+    "matugenTemplateEquicord": false,
+    "matugenTemplateBetterDiscord": false,
     "matugenTemplateEquibop": false,
     "matugenTemplateGhostty": false,
     "matugenTemplateFoot": false,
     "matugenTemplateAlacritty": false,
+    "matugenTemplateNeovim": true,
     "matugenTemplateWezterm": false,
     "matugenTemplateVscode": false,
     "matugenTemplateEmacs": false,
     "matugenTemplateZed": false,
+    "matugenTemplateNeovimSettings": {
+      "dark": {
+        "baseTheme": "vscode_dark",
+        "harmony": 0.5
+      },
+      "light": {
+        "baseTheme": "vscode_light",
+        "harmony": 0.5
+      }
+    },
     "screenCornersEnabled": true,
     "screenCornersOverFullscreen": true,
     "floatingWindowTitleBars": false,
