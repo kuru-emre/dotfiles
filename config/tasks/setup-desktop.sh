@@ -1,11 +1,7 @@
 #!/usr/bin/env bash
 #MISE extends = "ui"
-#MISE description = "Initialize Systemd Creds credentials and DMS desktop setup"
+#MISE description = "Initialize dekstop setup"
 #MISE skip_if = "[ \"$(uname -s)\" != 'Linux' ]"
-
-CRED_DIR="${XDG_CONFIG_HOME:-$HOME/.config}/credstore.encrypted"
-mkdir -p "$CRED_DIR"
-
 
 if [[ ! -d ~/.config/dms ]]; then
   gum spin --title "Running DMS headless setup..." -- \
