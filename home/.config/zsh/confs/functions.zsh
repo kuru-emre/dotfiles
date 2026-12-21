@@ -19,13 +19,13 @@ _down_or_atuin() {
   fi
 }
 
-fresh() {
+nvim() {
   if [[ -n "$KITTY_WINDOW_ID" ]]; then
     kitten @ set-spacing padding=0
-    command fresh "$@"
+    command nvim "$@"
     kitten @ set-spacing padding=default
   else
-    command fresh "$@"
+    command nvim "$@"
   fi
 }
 
