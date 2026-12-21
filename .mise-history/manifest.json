@@ -85,6 +85,9 @@
           "profile": null,
           "default": false
         }
+      ],
+      "include": [
+        "/config"
       ]
     },
     {
