@@ -54,9 +54,11 @@
           "default": false
         }
       ],
+      "exclude": [
+        "plugins"
+      ],
       "include": [
-        "clsettings.json",
-        "settings.json"
+        "*.json"
       ]
     },
     {
@@ -249,6 +251,8 @@
     "home/.local/share": 488,
     "home/.ssh": 448,
     "home@linux/.config/dms/clsettings.json": 428,
+    "home@linux/.config/dms/icc.json": 428,
+    "home@linux/.config/dms/monitors.json": 428,
     "home@linux/.config/user-dirs.dirs": 384
   }
 }
