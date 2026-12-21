@@ -6,7 +6,6 @@
 "~/.config/lig" = { mode = "track" }
 "~/.config/mise" = { mode = "track" }
 "~/.config/nvim" = { mode = "track" }
-"~/.config/fresh" = { mode = "track", include = ["config.json"] }
 "~/.config/starship" = { mode = "track" }
 "~/.config/zsh" = { mode = "track", exclude = ["*.zwc", "*dump*"] }
 "~/.config/zsh-patina" = { mode = "track" }
