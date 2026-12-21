@@ -23,4 +23,4 @@
 "~/.local/share/wallpapers" = { mode = "track", variants = [{ os = "linux" }] }
 "~/.config/dux" = { mode = "track", include = ["settings.json"], variants = [{ os = "linux" }] }
 "~/.config/dsearch" = { mode = "track", variants = [{ os = "linux" }] }
-"~/.config/dms" = { mode = "track", exclude = ["plugins"], include = ["*.json"], variants = [{ os = "linux" }] }
+"~/.config/dms" = { mode = "track", exclude = ["plugins", "monitors.json", "icc.json"], include = ["*.json"], variants = [{ os = "linux" }] }
