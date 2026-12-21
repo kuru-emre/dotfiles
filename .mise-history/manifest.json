@@ -74,7 +74,7 @@
       ]
     },
     {
-      "path": "home/.config/dux",
+      "path": "home/.config/dux/edit",
       "autosave": true,
       "encrypt": false,
       "variants": [
