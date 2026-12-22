@@ -25,4 +25,3 @@ color_theme = "auto"
 sops.strict = false
 disable_update_warning = true
 experimental = true
-system_packages.prefer = ["aur", "pacman", "apt", "dnf", "brew", "winget"]
