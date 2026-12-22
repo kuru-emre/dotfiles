@@ -1,2 +1,8 @@
 #!/usr/bin/env bash
-exec /usr/bin/kitty -1 "$@"
+SOCKET="unix:/tmp/kitty-socket"
+
+if /usr/bin/kitten @ --to "$SOCKET" launch --type=tab "$@" 2>/dev/null; then
+  /usr/bin/kitten @ --to "$SOCKET" focus-window 2>/dev/null
+else
+  exec /usr/bin/kitty --listen-on "$SOCKET" "$@"
+fi
