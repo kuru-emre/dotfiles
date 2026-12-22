@@ -4,6 +4,9 @@ return {
     "LazyVim/LazyVim",
     opts = {
       colorscheme = "tokyonight",
+      styles = {
+        floats = "transparent"
+      }
     },
   },
   {
