@@ -130,6 +130,20 @@
       "variants": []
     },
     {
+      "path": "home/.config/mimeapps.list",
+      "autosave": true,
+      "encrypt": false,
+      "variants": [
+        {
+          "os": [
+            "linux"
+          ],
+          "profile": null,
+          "default": false
+        }
+      ]
+    },
+    {
       "path": "home/.config/niri",
       "autosave": true,
       "encrypt": false,
