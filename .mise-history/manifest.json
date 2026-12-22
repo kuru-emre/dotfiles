@@ -14,6 +14,20 @@
       "variants": []
     },
     {
+      "path": "home/.config/brave-flags.conf",
+      "autosave": true,
+      "encrypt": false,
+      "variants": [
+        {
+          "os": [
+            "linux"
+          ],
+          "profile": null,
+          "default": false
+        }
+      ]
+    },
+    {
       "path": "home/.config/dankcal",
       "autosave": true,
       "encrypt": false,

@@ -1,6 +1,7 @@
 [dotfiles]
 # Cross-env
 "~/.config/atuin" = { mode = "track" }
+"~/.config/brave-flags.conf" = { mode = "track", variants = [{ os = "linux" }] }
 "~/.config/dankcal" = { mode = "track", variants = [{ os = "linux" }] }
 "~/.config/dfiles" = { mode = "track", variants = [{ os = "linux" }] }
 "~/.config/dms" = { mode = "track", exclude = ["plugins", "monitors.json", "icc.json"], include = ["*.json"], variants = [{ os = "linux" }] }
