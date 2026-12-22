@@ -1,3 +1,6 @@
+[settings]
+system_packages.prefer = ["paru", "apt", "dnf", "zypper", "apk", "brew", "winget", "scoop", "choco"]
+
 [bootstrap.hooks.pre-packages]
 run = "mise setup-env"
 
@@ -28,10 +31,10 @@ age = "latest"
 ufw = "latest"
 neovide = "latest"
 # Packages with different published name
-netbird = { names = { aur = "netbird-bin" } }
-zsh-patina = { names = { aur = "zsh-patina-bin" } }
-lig = { names = { aur = "lig-bin" } }
-topgrade = { names = { aur = "topgrade-bin" } }
+netbird = { names = { paru = "netbird-bin" } }
+zsh-patina = { names = { paru = "zsh-patina-bin" } }
+lig = { names = { paru = "lig-bin" } }
+topgrade = { names = { paru = "topgrade-bin" } }
 
 # Graphical
 # Only Linux - desktop env
