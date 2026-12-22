@@ -9,7 +9,7 @@ builtin = "history-watch"
 
 
 [bootstrap.plugins]
-paru = "file:///home/YOUR_USERNAME/.config/mise/plugins/paru"
+paru = "file:///home/kurue/.config/mise/plugins/paru"
 
 [bootstrap.user]
 login_shell = "zsh"
