@@ -7,7 +7,7 @@ run = "mise setup-desktop"
 [bootstrap.packages]
 # Cross-env - base environment
 ouch = "latest"
-nvim = { names = { pacman = "neovim" } }
+nvim = "latest"
 starship = "latest"
 usage = "latest"
 zsh = "latest"
@@ -27,8 +27,7 @@ moor = "latest"
 age = "latest"
 ufw = "latest"
 neovide = "latest"
-
-# AUR - base environment
+# Packages with different published name
 "aur:netbird-bin" = "latest"
 "aur:zsh-patina-bin" = "latest"
 "aur:lig-bin" = "latest"
@@ -38,9 +37,12 @@ neovide = "latest"
 # Only Linux - desktop env
 niri = { os = "linux", env = "desktop" }
 greetd = { os = "linux", env = "desktop" }
+dux-shell = { os = "linux", env = "desktop" }
+dux-icons = { os = "linux", env = "desktop" }
+dux-gop = { os = "linux", env = "desktop" }
 kimageformats = { os = "linux", env = "desktop" }
 qt6-imageformats = { os = "linux", env = "desktop" }
-libreoffice = { os = "linux", env = "desktop", names = { pacman = "libreoffice-fresh" } }
+libreoffice = { os = "linux", env = "desktop" }
 matugen = { os = "linux", env = "desktop" }
 cava = { os = "linux", env = "desktop" }
 khal = { os = "linux", env = "desktop" }
@@ -52,20 +54,15 @@ udisks2 = { os = "linux", env = "desktop" }
 i2c-tools = { os = "linux", env = "desktop" }
 oo7 = { os = "linux", env = "desktop" }
 wl-clipboard = { os = "linux", env = "desktop" }
-
-# AUR - desktop env
-"aur:dux-shell" = { os = "linux", env = "desktop" }
-"aur:dux-icons" = { os = "linux", env = "desktop" }
-"aur:dux-gop" = { os = "linux", env = "desktop" }
+# Packages with different published name
 "aur:dux-calendar-bin" = { os = "linux", env = "desktop" }
 "aur:dux-files-bin" = { os = "linux", env = "desktop" }
 "aur:dux-search-bin" = { os = "linux", env = "desktop" }
 "aur:dux-greeter-bin" = { os = "linux", env = "desktop" }
 "aur:dux-edit-bin" = { os = "linux", env = "desktop" }
 "aur:keyguard-bin" = { os = "linux", env = "desktop" }
-
 # Cross-env - desktop env
-"aur:visual-studio-code-bin" = { os = "linux", env = "desktop" }
+"aur:visual-studio-code-bin" = { env = "desktop" }
 kitty = { env = "desktop" }
-brave = { os = "linux", env = "desktop" }
+brave = { env = "desktop" }
 
