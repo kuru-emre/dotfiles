@@ -168,6 +168,20 @@
       "variants": []
     },
     {
+      "path": "home/.config/paru",
+      "autosave": true,
+      "encrypt": false,
+      "variants": [
+        {
+          "os": [
+            "linux"
+          ],
+          "profile": null,
+          "default": false
+        }
+      ]
+    },
+    {
       "path": "home/.config/starship",
       "autosave": true,
       "encrypt": false,
