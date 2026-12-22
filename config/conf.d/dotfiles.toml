@@ -18,6 +18,7 @@
 "~/.config/nvim" = { mode = "track" }
 "~/.config/paru" = { mode = "track", variants = [{ os = "linux" }] }
 "~/.config/starship" = { mode = "track" }
+"~/.config/topgrade" = { mode = "track" }
 "~/.config/user-dirs.dirs" = { mode = "track", variants = [{ os = "linux" }] }
 "~/.config/xdg-desktop-portal" = { mode = "track", variants = [{ os = "linux" }] }
 "~/.config/zsh" = { mode = "track", exclude = ["*.zwc", "*dump*"] }

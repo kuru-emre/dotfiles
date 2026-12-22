@@ -202,6 +202,12 @@
       "variants": []
     },
     {
+      "path": "home/.config/topgrade",
+      "autosave": true,
+      "encrypt": false,
+      "variants": []
+    },
+    {
       "path": "home/.config/user-dirs.dirs",
       "autosave": true,
       "encrypt": false,
