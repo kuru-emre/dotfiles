@@ -19,16 +19,6 @@ _down_or_atuin() {
   fi
 }
 
-nvim() {
-  if [[ -n "$KITTY_WINDOW_ID" ]]; then
-    kitten @ set-spacing padding=0
-    command nvim "$@"
-    kitten @ set-spacing padding=default
-  else
-    command nvim "$@"
-  fi
-}
-
 zle -N _down_or_atuin
 
 # Bind Down arrow (both normal and application cursor modes)
