@@ -22,6 +22,7 @@ history = { sync_interval = "2h", fetch_interval = "6h", watch = { debounce = "3
 cache_prune_age = "14d"
 write_targets = { dotfiles = "{{mise_config_dir}}/conf.d/dotfiles.toml", packages = "{{mise_config_dir}}/conf.d/packages.toml", tools = "{{mise_config_dir}}/conf.d/tools.toml" }
 color_theme = "auto"
+system_packages.prefer = ["pacman", "aur", "brew"]
 sops.strict = false
 disable_update_warning = true
 experimental = true
