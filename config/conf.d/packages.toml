@@ -28,7 +28,7 @@ age = "latest"
 ufw = "latest"
 neovide = "latest"
 # Packages with different published name
-netbird = { names = { aur = "netbird" } }
+netbird = { names = { aur = "netbird-bin" } }
 zsh-patina = { names = { aur = "zsh-patina-bin" } }
 lig = { names = { aur = "lig-bin" } }
 topgrade = { names = { aur = "topgrade-bin" } }
