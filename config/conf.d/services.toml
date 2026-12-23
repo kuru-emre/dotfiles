@@ -8,6 +8,10 @@ scope = "system"
 enabled = true
 state = "unchanged"
 
+[bootstrap.services.ufw]
+scope = "system"
+enabled = true
+
 [bootstrap.services.wpa_supplicant]
 state = "stopped"
 enabled = false
