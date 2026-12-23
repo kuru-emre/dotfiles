@@ -7,7 +7,7 @@
 "~/.config/dms" = { mode = "track", exclude = [
   "plugins",
   "monitors.json",
-  "icc.json",
+  "icc.json"
 ], include = [
   "*.json",
 ], variants = [
