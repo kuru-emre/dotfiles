@@ -9,8 +9,12 @@ android-cli = "latest"
 [bootstrap.hooks.post-tools]
 run = "android sdk install platform-tools"
 
-[env]
+[[env]]
 ANDROID_HOME = "{{ xdg_data_home }}/android/sdk"
 ANDROID_USER_HOME = "{{ xdg_data_home }}/android"
 ADB_VENDOR_KEYS = "{{ xdg_state_home }}/android"
-_.path = ["{{ xdg_data_home }}/android/platform-tools"]
+
+[[env]]
+_.path = [
+  "{{ xdg_data_home }}/android/platform-tools",
+]
