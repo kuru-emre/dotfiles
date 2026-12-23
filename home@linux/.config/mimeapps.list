@@ -116,5 +116,6 @@ application/x-tiled-tsx=com.microsoft.VSCode.desktop;
 audio/x-mpegurl=dev.duxlabs.edit.desktop;
 text/html=com.microsoft.VSCode.desktop;
 text/x-shellscript=fresh.desktop;
+application/octet-stream=dev.duxlabs.edit.desktop;
 
 [Removed Associations]
