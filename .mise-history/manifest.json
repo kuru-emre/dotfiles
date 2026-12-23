@@ -69,6 +69,7 @@
         }
       ],
       "exclude": [
+        "profiles",
         "plugins",
         "monitors.json",
         "icc.json"

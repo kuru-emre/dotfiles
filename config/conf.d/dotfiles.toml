@@ -31,7 +31,7 @@
   mode = "track",
   include = ["*.json"],
   variants = [{ os = "linux" }],
-  exclude = ["plugins", "monitors.json", "icc.json"],
+  exclude = ["profiles", "plugins", "monitors.json", "icc.json"],
 }
 "~/.config/dux/edit" = {
   mode = "track",
