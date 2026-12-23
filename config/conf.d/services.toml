@@ -8,6 +8,11 @@ scope = "system"
 enabled = true
 state = "unchanged"
 
+[bootstrap.services.wpa_supplicant]
+state = "stopped"
+enabled = false
+masked = true
+
 # User services
 [bootstrap.services.zsh-patina]
 scope = "user"
