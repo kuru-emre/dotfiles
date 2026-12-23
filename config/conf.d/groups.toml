@@ -7,7 +7,3 @@ system = true
 [bootstrap.users.kurue]
 group = "kurue"
 groups = ["i2c", "input"]
-
-[bootstrap.settings.host]
-hostname = "web-1"
-timezone = "UTC"
