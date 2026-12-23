@@ -1,5 +1,8 @@
+[gpg "ssh"]
+	allowedSignersFile = ~/.ssh/allowed_signers
+
 [core]
-  editor = fresh
+  editor = nvim
 	pager = delta
 
 [init]
@@ -40,6 +43,3 @@
 
 [commit]
 	gpgsign = true
-
-[gpg "ssh"]
-	allowedSignersFile = ~/.ssh/allowed_signers
