@@ -1,9 +1,6 @@
 [vars]
 REPOS_DIR = "~/Repos"
 
-[history.encryption]
-recipients = ["age19udr0n8rg5uy54lxfx4twlhvcpq9aj8nn2qmrmv6j6z8lpcxgveq80unsc"]
-
 [bootstrap.services.mise-history]
 builtin = "history-watch"
 
@@ -17,11 +14,21 @@ login_shell = "zsh"
 tools = { gum = "latest" }
 
 [settings]
-trusted_config_paths = ["~/.config", "~/Repos"]
-history = { sync_interval = "2h", fetch_interval = "6h", watch = { debounce = "30m", reconcile = "1h" }, allow_secret_values = ["oo7-portal"] }
-cache_prune_age = "14d"
-write_targets = { dotfiles = "{{mise_config_dir}}/conf.d/dotfiles.toml", packages = "{{mise_config_dir}}/conf.d/packages.toml", tools = "{{mise_config_dir}}/conf.d/tools.toml" }
-color_theme = "auto"
-sops.strict = false
-disable_update_warning = true
 experimental = true
+disable_update_warning = true
+cache_prune_age = "14d"
+trusted_config_paths = ["~/.config", "~/Repos"]
+history = {
+  sync_interval = "2h",
+  fetch_interval = "6h",
+  allow_secret_values = ["oo7-portal"],
+  watch = {
+    debounce = "30m",
+    reconcile = "1h"
+  },
+}
+write_targets = {
+  dotfiles = "{{mise_config_dir}}/conf.d/dotfiles.toml",
+  packages = "{{mise_config_dir}}/conf.d/packages.toml",
+  tools = "{{mise_config_dir}}/conf.d/tools.toml",
+}
