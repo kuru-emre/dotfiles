@@ -4,9 +4,21 @@
 "~/.config/brave-flags.conf" = { mode = "track", variants = [{ os = "linux" }] }
 "~/.config/dankcal" = { mode = "track", variants = [{ os = "linux" }] }
 "~/.config/dfiles" = { mode = "track", variants = [{ os = "linux" }] }
-"~/.config/dms" = { mode = "track", exclude = ["plugins", "monitors.json", "icc.json"], include = ["*.json"], variants = [{ os = "linux" }] }
+"~/.config/dms" = { mode = "track", exclude = [
+  "plugins",
+  "monitors.json",
+  "icc.json",
+], include = [
+  "*.json",
+], variants = [
+  { os = "linux" },
+] }
 "~/.config/dsearch" = { mode = "track", variants = [{ os = "linux" }] }
-"~/.config/dux/edit" = { mode = "track", include = ["/settings.json"], variants = [{ os = "linux" }] }
+"~/.config/dux/edit" = { mode = "track", include = [
+  "/settings.json",
+], variants = [
+  { os = "linux" },
+] }
 "~/.config/fontconfig" = { mode = "track", variants = [{ os = "linux" }] }
 "~/.config/git" = { mode = "track" }
 "~/.config/kitty" = { mode = "track", include = ["kitty.conf"] }
@@ -14,13 +26,20 @@
 # Linux only
 "~/.config/mimeapps.list" = { mode = "track", variants = [{ os = "linux" }] }
 "~/.config/mise" = { mode = "track" }
-"~/.config/niri" = { mode = "track", exclude = ["dms", "*backup*"], variants = [{ os = "linux" }] }
+"~/.config/niri" = { mode = "track", exclude = [
+  "dms",
+  "*backup*",
+], variants = [
+  { os = "linux" },
+] }
 "~/.config/nvim" = { mode = "track" }
 "~/.config/paru" = { mode = "track", variants = [{ os = "linux" }] }
 "~/.config/starship" = { mode = "track" }
 "~/.config/topgrade" = { mode = "track" }
 "~/.config/user-dirs.dirs" = { mode = "track", variants = [{ os = "linux" }] }
-"~/.config/xdg-desktop-portal" = { mode = "track", variants = [{ os = "linux" }] }
+"~/.config/xdg-desktop-portal" = { mode = "track", variants = [
+  { os = "linux" },
+] }
 "~/.config/zsh" = { mode = "track", exclude = ["*.zwc", "*dump*"] }
 "~/.config/zsh-patina" = { mode = "track" }
 "~/.local/bin" = { mode = "track", include = ["kitty"] }
