@@ -1,18 +1,14 @@
 [dotfiles]
-# Cross-env
 "~/.config/atuin" = { mode = "track" }
 "~/.config/brave-flags.conf" = { mode = "track", variants = [{ os = "linux" }] }
 "~/.config/dankcal" = { mode = "track", variants = [{ os = "linux" }] }
 "~/.config/dfiles" = { mode = "track", variants = [{ os = "linux" }] }
-"~/.config/dms" = { mode = "track", exclude = [
-  "plugins",
-  "monitors.json",
-  "icc.json"
-], include = [
-  "*.json",
-], variants = [
-  { os = "linux" },
-] }
+"~/.config/dms" = {
+  mode = "track",
+  include = ["*.json"],
+  variants = [{ os = "linux" }],
+  exclude = ["plugins", "monitors.json", "icc.json"],
+}
 "~/.config/dsearch" = { mode = "track", variants = [{ os = "linux" }] }
 "~/.config/dux/edit" = { mode = "track", include = [
   "/settings.json",
@@ -23,7 +19,6 @@
 "~/.config/git" = { mode = "track" }
 "~/.config/kitty" = { mode = "track", include = ["kitty.conf"] }
 "~/.config/lig" = { mode = "track" }
-# Linux only
 "~/.config/mimeapps.list" = { mode = "track", variants = [{ os = "linux" }] }
 "~/.config/mise" = { mode = "track" }
 "~/.config/niri" = { mode = "track", exclude = [
