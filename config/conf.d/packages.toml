@@ -27,6 +27,7 @@ moor = "latest"
 age = "latest"
 ufw = "latest"
 neovide = "latest"
+difftastic = "latest"
 # Packages with different published name
 "aur:netbird-bin" = "latest"
 "aur:zsh-patina-bin" = "latest"
