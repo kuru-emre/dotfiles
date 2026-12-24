@@ -31,3 +31,17 @@ map({ "n", "i" }, "<C-z>", "<cmd>undo<cr>", { desc = "Undo" })
 
 -- Multi-cursor next match (Ctrl+D) — requires vim-visual-multi plugin if desired,
 -- otherwise maps to LazyVim's built-in incremental selection or flash jump
+-- Copy to system clipboard in Visual mode
+vim.keymap.set('v', '<C-c>', '"+y', { desc = 'Copy to system clipboard' })
+
+-- Cut to system clipboard in Visual mode
+vim.keymap.set('v', '<C-x>', '"+d', { desc = 'Cut to system clipboard' })
+
+-- Paste from system clipboard in Insert mode (raw, without auto-indent glitches)
+vim.keymap.set('i', '<C-v>', '<C-r><C-o>+', { desc = 'Paste from system clipboard' })
+
+-- Paste from system clipboard in Command-line mode (e.g., when searching with / or typing :)
+vim.keymap.set('c', '<C-v>', '<C-r>+', { desc = 'Paste in command line' })
+
+-- Paste from system clipboard in Visual mode (replaces selection without overwriting clipboard)
+vim.keymap.set('v', '<C-v>', '"_d"+P', { desc = 'Paste over selection' })
