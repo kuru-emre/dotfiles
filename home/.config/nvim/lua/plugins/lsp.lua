@@ -1,14 +1,42 @@
 return {
   {
-    "folke/lazydev.nvim",
+    "saghen/blink.cmp",
     opts = {
-      library = {
-        { path = "${3rd}/luv/library", words = { "vim%.uv" } },
-        { path = "LazyVim",            words = { "LazyVim" } },
-        { path = "snacks.nvim",        words = { "Snacks" } },
-        { path = "lazy.nvim",          words = { "LazyVim" } },
-        { path = "nvim-lspconfig",     words = { "lspconfig.settings" } },
+      -- Choose your preferred keymap style:
+      -- "enter" (LazyVim default), "super-tab" (Tab to accept), or "default" (Ctrl-y to accept)
+      keymap = {
+        preset = "enter",
+      },
+
+      completion = {
+        -- Add clean borders and treesitter syntax highlighting to the menu
+        menu = {
+          border = "rounded",
+          draw = {
+            treesitter = { "lsp" },
+          },
+        },
+        -- Automatically show type definitions & docs next to the selected item
+        documentation = {
+          auto_show = true,
+          auto_show_delay_ms = 150,
+          window = {
+            border = "rounded",
+          },
+        },
+        -- Show faint inline preview text as you type
+        ghost_text = {
+          enabled = true,
+        },
+      },
+
+      -- Show function parameter hints while typing arguments
+      signature = {
+        enabled = true,
+        window = {
+          border = "rounded",
+        },
       },
     },
-  }
+  },
 }
