@@ -1,12 +1,15 @@
 return {
   { "nvim-tree/nvim-web-devicons", lazy = true },
   {
+    "folke/tokyonight.nvim",
+    opts = {
+      style = "night"
+    },
+  },
+  {
     "LazyVim/LazyVim",
     opts = {
       colorscheme = "tokyonight",
-      styles = {
-        floats = "transparent"
-      }
     },
   },
   {
