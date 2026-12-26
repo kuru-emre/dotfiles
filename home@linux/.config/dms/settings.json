@@ -128,7 +128,7 @@
       "maximizeDetection": true,
       "useOverlayLayer": false,
       "hideOnFullscreen": false,
-      "scrollEnabled": false,
+      "scrollEnabled": true,
       "scrollXBehavior": "none",
       "scrollYBehavior": "workspace",
       "middleClickAction": "none",
@@ -161,7 +161,7 @@
       "islandRouteNotificationCenter": "island",
       "islandRouteClipboard": "island",
       "islandRoutePowerMenu": "island",
-      "islandNotificationExpand": true,
+      "islandNotificationExpand": false,
       "islandRouteWallpaper": "island",
       "hideOnLastDisplay": false,
       "islandRouteWeather": "follow",
@@ -294,7 +294,7 @@
       "islandSpringDamping": 37,
       "islandSpringMass": 1,
       "islandPillShape": false,
-      "islandActivityColors": false,
+      "islandActivityColors": true,
       "islandExpandedColor": ""
     },
     {
@@ -1186,5 +1186,8 @@
       "harmony": 0.5
     }
   },
-  "matugenTemplateNeovimSetBackground": true
+  "matugenTemplateNeovimSetBackground": true,
+  "notificationHistoryMaxAgeDays": 3,
+  "notificationShowTimeoutBar": true,
+  "notificationOverlayEnabled": true
 }
