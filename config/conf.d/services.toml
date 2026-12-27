@@ -18,6 +18,11 @@ enabled = false
 masked = true
 
 # User services
+[bootstrap.services.keyguard]
+scope = "user"
+enabled = true
+command = ""
+
 [bootstrap.services.zsh-patina]
 scope = "user"
 enabled = true
