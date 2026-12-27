@@ -28,7 +28,7 @@
 # sudo_command = "sudo"
 
 # Disable specific steps - same options as the command line flag
-disable = ["pip3", "skills"]
+disable = ["pip3", "skills", "node"]
 
 # Run these steps before all others
 # first = ["chezmoi"]
